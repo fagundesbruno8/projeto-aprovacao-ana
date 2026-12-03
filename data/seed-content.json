@@ -1,0 +1,1368 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-03",
+ "notice": "Conteúdo gerado por IA, conferido pontualmente contra o Planalto; status rascunho/pendente até revisão da usuária.",
+ "materials": [
+  {
+   "id": "seed-m-9784-teoria",
+   "topicId": "ce-16",
+   "kind": "teoria",
+   "title": "Lei 9.784/1999 — prazos e recursos que mais caem",
+   "body": "Princípios (art. 2º): legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.\n\nPrazos-chave:\n• Prazo geral para atos do órgão e dos administrados, sem disposição específica: 5 dias, salvo força maior (art. 24).\n• Decisão após concluída a instrução: até 30 dias, prorrogáveis por igual período com motivação expressa (art. 49).\n• Recurso: cabe por razões de legalidade e de mérito (art. 56). É dirigido à autoridade que decidiu; se ela não reconsiderar em 5 dias, encaminha à autoridade superior (art. 56, §1º).\n• Prazo para interpor recurso: 10 dias, contados da ciência ou divulgação oficial da decisão (art. 59).\n• Prazo para decidir o recurso: até 30 dias a partir do recebimento dos autos, quando a lei não fixar outro (art. 59, §1º).\n• Decadência: a Administração tem 5 anos para anular atos com efeitos favoráveis ao destinatário, contados da prática do ato, salvo comprovada má-fé (art. 54).\n\nÓrgão do recurso (art. 64): pode confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida.\nRevisão (art. 65): processos de que resultem sanções podem ser revistos a qualquer tempo, de ofício ou a pedido, diante de fatos novos ou circunstâncias relevantes que justifiquem a inadequação da sanção.\n\nPegadinhas comuns: confundir recurso (10 dias) com reconsideração (5 dias); achar que a decadência do art. 54 alcança casos de má-fé; esquecer que a revisão do art. 65 é para processos sancionatórios.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "arts. 2º, 24, 49, 54, 56, 59, 64 e 65"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-9784-mapa",
+   "topicId": "ce-16",
+   "kind": "mapa",
+   "title": "Mapa mental — Processo administrativo federal",
+   "body": "Lei 9.784/1999\n  Princípios (art. 2º)\n    legalidade · finalidade · motivação\n    razoabilidade · proporcionalidade · moralidade\n    ampla defesa · contraditório · segurança jurídica\n    interesse público · eficiência\n  Prazos\n    geral: 5 dias (art. 24)\n    decidir: 30 dias + 30 motivados (art. 49)\n    recurso: 10 dias (art. 59)\n      reconsideração: 5 dias (art. 56 §1º)\n      julgar recurso: 30 dias (art. 59 §1º)\n    anular ato favorável: 5 anos, salvo má-fé (art. 54)\n  Recurso\n    legalidade e mérito (art. 56)\n    confirmar · modificar · anular · revogar (art. 64)\n  Revisão de sanções\n    a qualquer tempo, fatos novos (art. 65)",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "arts. 2º, 24, 49, 54, 56, 59, 64 e 65"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-aposentadoria-exemplo",
+   "topicId": "ce-16",
+   "kind": "exemplo",
+   "title": "Exemplo do serviço público — processo de aposentadoria",
+   "body": "Use sua rotina no setor de aposentadoria para fixar a Lei 9.784/1999 (aplicada aqui como referência federal; no Estado, confira também a norma estadual de processo administrativo, se houver):\n• Instrução: juntada de certidões de tempo de contribuição e documentos funcionais é a fase de instrução; concluída, conta o prazo para decidir.\n• Motivação: o indeferimento de um pedido precisa indicar fatos e fundamentos jurídicos.\n• Recurso: o servidor que discorda pode recorrer por razões de legalidade e de mérito; a autoridade que decidiu pode reconsiderar antes de encaminhar ao superior.\n• Decadência: se um ato favorável foi praticado com erro (sem má-fé do beneficiário), a anulação fica sujeita ao prazo de 5 anos do art. 54.\nAtenção: este exemplo é didático. Regras específicas de aposentadoria (ex.: registro pelo Tribunal de Contas) não estão no recorte do edital e não devem ser estudadas agora.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "arts. 38, 49, 50, 54 e 56"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-lai-resumo",
+   "topicId": "ce-13",
+   "kind": "resumo",
+   "title": "LAI (Lei 12.527/2011) — resumo de prazos e diretrizes",
+   "body": "Diretrizes (art. 3º): publicidade como preceito geral e sigilo como exceção; divulgação de informações de interesse público independentemente de solicitação (transparência ativa); uso de tecnologia da informação; cultura de transparência; controle social.\n\nPedido de acesso (art. 11): acesso imediato à informação disponível; não sendo possível, prazo não superior a 20 dias, prorrogável por mais 10 dias mediante justificativa expressa, com ciência ao requerente.\n\nRecurso (art. 15): 10 dias a contar da ciência do indeferimento.\n\nClassificação de sigilo — prazos máximos contados da produção (art. 24, §1º): ultrassecreta 25 anos; secreta 15 anos; reservada 5 anos.\n\nLigação com o edital: o mesmo tema aparece em Noções de Administração Pública (transparência ativa/passiva, controle social, accountability).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+     "locator": "arts. 3º, 11, 15 e 24"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-4320-teoria",
+   "topicId": "ce-22",
+   "kind": "teoria",
+   "title": "Execução da despesa — empenho, liquidação e pagamento (Lei 4.320/1964)",
+   "body": "Estágios da despesa:\n1. Empenho (art. 58): ato da autoridade competente que cria para o Estado obrigação de pagamento, pendente ou não de implemento de condição. É vedada despesa sem prévio empenho (art. 60).\n2. Liquidação (art. 63): verificação do direito adquirido pelo credor, com base nos títulos e documentos comprobatórios do crédito.\n3. Pagamento (arts. 62, 64 e 65): só é efetuado quando ordenado após a regular liquidação; a ordem de pagamento é o despacho da autoridade competente determinando que a despesa seja paga; é feito por tesouraria/pagadoria ou bancos credenciados e, excepcionalmente, por adiantamento.\n\nRegime (art. 35): pertencem ao exercício as receitas nele arrecadadas (regime de caixa) e as despesas nele legalmente empenhadas (regime de competência).\nRestos a pagar (art. 36): despesas empenhadas mas não pagas até 31 de dezembro, distinguindo processadas (já liquidadas) e não processadas.\nPrincípios citados no art. 2º: unidade, universalidade e anualidade.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "arts. 2º, 35, 36, 58, 60, 62, 63, 64 e 65"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-creditos-resumo",
+   "topicId": "ce-20",
+   "kind": "resumo",
+   "title": "Créditos adicionais (Lei 4.320/1964, art. 41)",
+   "body": "• Suplementares: reforço de dotação orçamentária já existente.\n• Especiais: despesas sem dotação orçamentária específica.\n• Extraordinários: despesas urgentes e imprevistas (guerra, comoção intestina ou calamidade pública).\nDica de prova: \"reforço\" → suplementar; \"não há dotação\" → especial; \"urgente e imprevisível\" → extraordinário.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "art. 41"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-lrf-resumo",
+   "topicId": "ce-24",
+   "kind": "resumo",
+   "title": "LRF — limites de despesa com pessoal",
+   "body": "Limites globais sobre a receita corrente líquida (art. 19): União 50%; Estados 60%; Municípios 60%.\nRepartição nos Estados (art. 20, II): Legislativo (incluído o TCE) 3%; Judiciário 6%; Executivo 49%; Ministério Público 2%.\nAlerta do Tribunal de Contas: quando a despesa ultrapassa 90% do limite (art. 59, §1º, II).\nLimite prudencial: acima de 95% do limite ficam vedadas as condutas do art. 22, parágrafo único.\nExcesso sobre o limite (art. 23): eliminar o percentual excedente nos dois quadrimestres seguintes, sendo pelo menos um terço no primeiro.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "locator": "arts. 19, 20, 22, 23 e 59"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-14133-resumo",
+   "topicId": "ce-26",
+   "kind": "resumo",
+   "title": "Lei 14.133/2021 — fases, modalidades e critérios",
+   "body": "Fases, em sequência (art. 17): preparatória → divulgação do edital → apresentação de propostas e lances (quando for o caso) → julgamento → habilitação → recursal → homologação.\nRepare: a regra é julgar ANTES de habilitar.\n\nModalidades (art. 28): pregão, concorrência, concurso, leilão e diálogo competitivo. (Tomada de preços e convite não existem na lei nova.)\n\nCritérios de julgamento (art. 33): menor preço; maior desconto; melhor técnica ou conteúdo artístico; técnica e preço; maior lance (leilão); maior retorno econômico.\n\nPrincípios (art. 5º) incluem, além dos clássicos LIMPE: interesse público, probidade, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "locator": "arts. 5º, 17, 28 e 33"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-14133-mapa",
+   "topicId": "ce-26",
+   "kind": "mapa",
+   "title": "Mapa mental — Licitação na Lei 14.133/2021",
+   "body": "Licitação (Lei 14.133/2021)\n  Fases (art. 17)\n    preparatória\n    divulgação do edital\n    propostas e lances\n    julgamento\n    habilitação\n    recursal\n    homologação\n  Modalidades (art. 28)\n    pregão\n    concorrência\n    concurso\n    leilão\n    diálogo competitivo\n  Critérios (art. 33)\n    menor preço · maior desconto\n    melhor técnica ou conteúdo artístico\n    técnica e preço\n    maior lance (leilão)\n    maior retorno econômico",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "locator": "arts. 17, 28 e 33"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-improbidade-resumo",
+   "topicId": "ce-12",
+   "kind": "resumo",
+   "title": "Improbidade após a Lei 14.230/2021",
+   "body": "• Só há improbidade com conduta DOLOSA tipificada nos arts. 9º, 10 e 11 (art. 1º, §1º). Dolo = vontade livre e consciente de alcançar o resultado ilícito; não basta a voluntariedade (art. 1º, §2º).\n• Art. 9º: enriquecimento ilícito. Art. 10: lesão ao erário (perda patrimonial efetiva e comprovada). Art. 11: violação de princípios (deveres de honestidade, imparcialidade e legalidade), nas condutas enumeradas.\n• Sanções (art. 12): suspensão de direitos políticos até 14 anos (art. 9º) e até 12 anos (art. 10); no art. 11 não há suspensão de direitos políticos. Proibição de contratar: até 14, 12 e 4 anos, respectivamente.\n• Prescrição: 8 anos (art. 23).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "locator": "arts. 1º, 9º, 10, 11, 12 e 23"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-lgpd-resumo",
+   "topicId": "ce-14",
+   "kind": "resumo",
+   "title": "LGPD no setor público — essencial",
+   "body": "Definições (art. 5º): dado pessoal = informação relacionada a pessoa natural identificada ou identificável; dado sensível = origem racial ou étnica, convicção religiosa, opinião política, filiação sindical ou a organização religiosa, filosófica ou política, saúde, vida sexual, genético ou biométrico; titular = pessoa natural a quem se referem os dados; controlador = a quem competem as decisões sobre o tratamento.\nPrincípios (art. 6º): boa-fé + finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação, responsabilização e prestação de contas.\nBases legais (art. 7º): 10 hipóteses; para o poder público destacam-se o cumprimento de obrigação legal (inciso II) e a execução de políticas públicas (inciso III).\nPoder público (art. 23): tratamento para atender à finalidade pública, na persecução do interesse público, para executar competências legais.\nEncarregado (art. 41): o controlador deve indicar encarregado pelo tratamento de dados.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "locator": "arts. 5º, 6º, 7º, 23 e 41"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-225-resumo",
+   "topicId": "lea-01",
+   "kind": "resumo",
+   "title": "CF/88, art. 225 — meio ambiente",
+   "body": "Caput: todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida; cabe ao Poder Público e à coletividade defendê-lo e preservá-lo para as presentes e futuras gerações.\n§1º: incumbências do Poder Público — ex.: exigir estudo prévio de impacto ambiental (com publicidade) para obra ou atividade potencialmente causadora de significativa degradação (inciso IV); proteger fauna e flora, vedadas práticas que submetam animais a crueldade (inciso VII).\n§3º: condutas lesivas sujeitam pessoas físicas ou jurídicas a sanções penais e administrativas, independentemente da obrigação de reparar os danos (tríplice responsabilidade).\n§4º: são patrimônio nacional a Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira.\nRevise a redação completa no Planalto: o artigo recebeu emendas (ex.: §7º e inciso VIII do §1º).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "locator": "art. 225"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-lc140-resumo",
+   "topicId": "lea-02",
+   "kind": "resumo",
+   "title": "LC 140/2011 — cooperação e competência",
+   "body": "Objetivos (art. 3º): proteger o meio ambiente com gestão descentralizada, democrática e eficiente; garantir equilíbrio entre desenvolvimento e proteção; harmonizar políticas evitando sobreposição e conflitos; garantir uniformidade da política ambiental respeitando peculiaridades regionais e locais.\nInstrumentos de cooperação (art. 4º): consórcios públicos; convênios e acordos de cooperação técnica (podem ter prazo indeterminado); Comissão Tripartite Nacional, Comissões Tripartites Estaduais e Comissão Bipartite do DF; fundos públicos e privados e outros instrumentos econômicos; delegação de atribuições; delegação da execução de ações administrativas.\nLicenciamento por um único ente (art. 13): os demais podem se manifestar, de forma não vinculante.\nAuto de infração (art. 17): compete ao órgão responsável pelo licenciamento; os demais entes podem fiscalizar, mas prevalece o auto lavrado pelo órgão licenciador (§3º).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm",
+     "locator": "arts. 3º, 4º, 13 e 17"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-6938-mapa",
+   "topicId": "lea-03",
+   "kind": "mapa",
+   "title": "Mapa mental — PNMA e SISNAMA (Lei 6.938/1981)",
+   "body": "Lei 6.938/1981\n  Objetivo (art. 2º)\n    preservação, melhoria e recuperação da qualidade ambiental\n  SISNAMA (art. 6º)\n    órgão superior: Conselho de Governo\n    consultivo e deliberativo: CONAMA\n    órgão central\n    executores: IBAMA e ICMBio\n    seccionais: órgãos/entidades estaduais (ex.: IMA/SC)\n    locais: órgãos/entidades municipais\n  Instrumentos (art. 9º) — exemplos\n    padrões de qualidade ambiental\n    zoneamento ambiental\n    avaliação de impactos ambientais\n    licenciamento e revisão de atividades poluidoras",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm",
+     "locator": "arts. 2º, 6º e 9º"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-logica-teoria",
+   "topicId": "rlm-07",
+   "kind": "teoria",
+   "title": "Negações e equivalências que a FURB costuma cobrar",
+   "body": "Negação de \"e\": ~(p ∧ q) ≡ ~p ∨ ~q. Ex.: \"Ana estuda e trabalha\" → \"Ana não estuda ou não trabalha\".\nNegação de \"ou\": ~(p ∨ q) ≡ ~p ∧ ~q.\nNegação do condicional: ~(p → q) ≡ p ∧ ~q. Ex.: \"Se chove, levo guarda-chuva\" → \"Chove e não levo guarda-chuva\".\nEquivalências do condicional: p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q.\nNegação de \"todo A é B\": \"algum A não é B\". Negação de \"nenhum A é B\": \"algum A é B\".\nCondicional só é falso quando o antecedente é verdadeiro e o consequente é falso.",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V, p. 58 — Lógica proposicional e argumentação"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-m-crase-resumo",
+   "topicId": "lp-06",
+   "kind": "resumo",
+   "title": "Crase — regras essenciais",
+   "body": "Crase = fusão da preposição \"a\" com o artigo \"a(s)\" ou com o \"a\" inicial de aquele(s), aquela(s), aquilo.\nOcorre: antes de palavra feminina que admite artigo, quando o termo regente exige \"a\" (ex.: \"Refiro-me à servidora\").\nNão ocorre: antes de masculino, de verbo, de pronomes pessoais e da maioria dos de tratamento, entre palavras repetidas (\"cara a cara\"), antes de \"uma\" indefinido.\nLocuções femininas adverbiais, prepositivas e conjuntivas levam acento: \"às vezes\", \"à medida que\", \"à custa de\".\nTeste prático: troque a palavra feminina por uma masculina — se surgir \"ao\", há crase.",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V, p. 58 — Emprego do sinal indicativo de crase"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  }
+ ],
+ "questions": [
+  {
+   "id": "seed-q-9784-1",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-16"
+   ],
+   "stem": "Segundo a Lei n.º 9.784/1999, salvo disposição legal específica, o prazo para interposição de recurso administrativo é de:",
+   "options": [
+    "5 dias, contados da decisão.",
+    "10 dias, contados da ciência ou divulgação oficial da decisão recorrida.",
+    "15 dias, contados da publicação.",
+    "30 dias, contados do recebimento dos autos.",
+    "5 anos, contados da prática do ato."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 59: salvo disposição legal específica, é de dez dias o prazo para interposição de recurso, contado da ciência ou divulgação oficial da decisão.",
+   "distractors": [
+    "5 dias é o prazo para a autoridade reconsiderar (art. 56, §1º) e o prazo geral do art. 24, não o de recurso.",
+    "15 dias não aparece na Lei 9.784 para recurso.",
+    "30 dias é o prazo para DECIDIR o recurso (art. 59, §1º).",
+    "5 anos é o prazo decadencial para anular atos favoráveis (art. 54)."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "art. 59"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-9784-2",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-16"
+   ],
+   "stem": "De acordo com a Lei n.º 9.784/1999, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários:",
+   "options": [
+    "é imprescritível, por se tratar de nulidade.",
+    "decai em 10 anos, contados da publicação do ato.",
+    "decai em 5 anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+    "decai em 5 anos em qualquer hipótese, inclusive com má-fé.",
+    "prescreve em 2 anos, contados da ciência do vício."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 54: decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+   "distractors": [
+    "Há prazo decadencial expresso no art. 54.",
+    "Não é 10 anos nem contado da publicação.",
+    "A má-fé comprovada afasta a decadência.",
+    "Não há prazo de 2 anos nem contagem a partir da ciência."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "art. 54"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-9784-3",
+   "subjectId": "nap",
+   "topicIds": [
+    "nap-05"
+   ],
+   "stem": "Na Lei n.º 9.784/1999, o recurso administrativo é dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar, encaminhará o recurso à autoridade superior no prazo de:",
+   "options": [
+    "24 horas.",
+    "3 dias.",
+    "5 dias.",
+    "10 dias.",
+    "30 dias."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 56, §1º: se não reconsiderar no prazo de cinco dias, encaminhará à autoridade superior.",
+   "distractors": [
+    "Não há prazo de 24 horas para isso.",
+    "3 dias não é o prazo legal.",
+    "10 dias é o prazo para interpor o recurso (art. 59).",
+    "30 dias é o prazo para decidir (arts. 49 e 59, §1º)."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "art. 56, §1º"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-lai-1",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-13"
+   ],
+   "stem": "Conforme a Lei n.º 12.527/2011, não sendo possível conceder o acesso imediato à informação, o órgão deverá atender ao pedido em prazo não superior a:",
+   "options": [
+    "10 dias, prorrogáveis por mais 10.",
+    "15 dias, improrrogáveis.",
+    "20 dias, prorrogáveis por mais 10 dias mediante justificativa expressa.",
+    "30 dias, prorrogáveis por mais 30.",
+    "5 dias úteis."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 11, §§1º e 2º: prazo não superior a 20 dias, prorrogável por mais 10 mediante justificativa expressa, cientificado o requerente.",
+   "distractors": [
+    "10 dias é o prazo de recurso (art. 15) e da prorrogação, não o prazo principal.",
+    "Não há prazo de 15 dias improrrogáveis.",
+    "30+30 confunde com a Lei 9.784.",
+    "Não há prazo de 5 dias úteis na LAI para isso."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+     "locator": "art. 11"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-lai-2",
+   "subjectId": "nap",
+   "topicIds": [
+    "nap-07"
+   ],
+   "stem": "Na Lei de Acesso à Informação, o prazo máximo de restrição de acesso de uma informação classificada como secreta é de:",
+   "options": [
+    "5 anos.",
+    "10 anos.",
+    "15 anos.",
+    "25 anos.",
+    "50 anos."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 24, §1º: ultrassecreta 25 anos; secreta 15 anos; reservada 5 anos.",
+   "distractors": [
+    "5 anos é para reservada.",
+    "10 anos não é uma das categorias.",
+    "25 anos é para ultrassecreta.",
+    "50 anos não existe como prazo de classificação."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+     "locator": "art. 24, §1º"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-4320-1",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-22"
+   ],
+   "stem": "Segundo a Lei n.º 4.320/1964, a verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito, corresponde ao estágio da despesa denominado:",
+   "options": [
+    "empenho.",
+    "fixação.",
+    "liquidação.",
+    "ordem de pagamento.",
+    "inscrição em restos a pagar."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 63: a liquidação consiste na verificação do direito adquirido pelo credor com base nos títulos e documentos comprobatórios.",
+   "distractors": [
+    "Empenho cria a obrigação de pagamento (art. 58).",
+    "Fixação é a etapa de planejamento (autorização na LOA), não a verificação do direito do credor.",
+    "Ordem de pagamento é o despacho que determina o pagamento (art. 64).",
+    "Restos a pagar são despesas empenhadas e não pagas até 31/12 (art. 36)."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "arts. 58, 63, 64 e 36"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-4320-2",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-20"
+   ],
+   "stem": "Créditos adicionais destinados a despesas para as quais não haja dotação orçamentária específica são classificados, pela Lei n.º 4.320/1964, como:",
+   "options": [
+    "suplementares.",
+    "especiais.",
+    "extraordinários.",
+    "complementares.",
+    "emergenciais."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 41, II: especiais, destinados a despesas sem dotação orçamentária específica.",
+   "distractors": [
+    "Suplementares reforçam dotação existente (inciso I).",
+    "Extraordinários são para despesas urgentes e imprevistas (inciso III).",
+    "'Complementares' não é espécie legal de crédito adicional.",
+    "'Emergenciais' não é espécie legal de crédito adicional."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "art. 41"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-4320-3",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-22"
+   ],
+   "stem": "Consideram-se restos a pagar, nos termos da Lei n.º 4.320/1964:",
+   "options": [
+    "as receitas lançadas e não arrecadadas até 31 de dezembro.",
+    "as despesas empenhadas, mas não pagas até o dia 31 de dezembro, distinguindo-se as processadas das não processadas.",
+    "as despesas liquidadas e pagas após o encerramento do exercício.",
+    "as dotações não utilizadas, que se transferem automaticamente ao exercício seguinte.",
+    "as despesas sem empenho realizadas em caráter de urgência."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 36: restos a pagar são as despesas empenhadas mas não pagas até 31 de dezembro, distinguindo processadas e não processadas.",
+   "distractors": [
+    "Receita não arrecadada não é resto a pagar (é dívida ativa, se for o caso).",
+    "Despesa paga não é resto a pagar.",
+    "Dotações não utilizadas não se transferem como restos a pagar.",
+    "Despesa sem prévio empenho é vedada (art. 60)."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "arts. 36 e 60"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-lrf-1",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-24"
+   ],
+   "stem": "Pela Lei Complementar n.º 101/2000, no âmbito dos Estados, o limite de despesa total com pessoal do Poder Executivo corresponde a qual percentual da receita corrente líquida?",
+   "options": [
+    "60%.",
+    "50%.",
+    "49%.",
+    "6%.",
+    "3%."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 20, II, c: 49% para o Executivo estadual. O limite global do Estado é 60% (art. 19, II).",
+   "distractors": [
+    "60% é o limite global do Estado (art. 19, II).",
+    "50% é o limite global da União (art. 19, I).",
+    "6% é o do Judiciário estadual (art. 20, II, b).",
+    "3% é o do Legislativo estadual, incluído o TCE (art. 20, II, a)."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "locator": "arts. 19 e 20"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-lrf-2",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-23"
+   ],
+   "stem": "Segundo a LRF, se a despesa total com pessoal de um Poder ultrapassar o limite, o percentual excedente deverá ser eliminado:",
+   "options": [
+    "no mesmo quadrimestre.",
+    "nos dois quadrimestres seguintes, sendo pelo menos um terço no primeiro.",
+    "em até 12 meses, sem percentual mínimo.",
+    "nos três quadrimestres seguintes, metade no primeiro.",
+    "até o final do mandato do chefe do Poder."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 23: eliminar nos dois quadrimestres seguintes, sendo pelo menos um terço no primeiro.",
+   "distractors": [
+    "Não precisa ser no mesmo quadrimestre.",
+    "Há prazo e percentual mínimo definidos.",
+    "São dois quadrimestres, com um terço no primeiro.",
+    "Não há regra vinculada ao mandato."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "locator": "art. 23"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-14133-1",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-26"
+   ],
+   "stem": "Na Lei n.º 14.133/2021, como regra, a fase de habilitação ocorre:",
+   "options": [
+    "antes da divulgação do edital.",
+    "antes da apresentação de propostas.",
+    "depois do julgamento das propostas.",
+    "depois da homologação.",
+    "simultaneamente à fase preparatória."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 17: a sequência é preparatória, divulgação do edital, propostas e lances, julgamento, habilitação, recursal e homologação.",
+   "distractors": [
+    "A divulgação do edital vem antes; habilitação não precede o edital.",
+    "Propostas vêm antes do julgamento e da habilitação.",
+    "Homologação é a última fase.",
+    "A fase preparatória é a primeira e distinta da habilitação."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "locator": "art. 17"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-14133-2",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-25"
+   ],
+   "stem": "São modalidades de licitação previstas na Lei n.º 14.133/2021:",
+   "options": [
+    "concorrência, tomada de preços, convite, concurso e leilão.",
+    "pregão, concorrência, concurso, leilão e diálogo competitivo.",
+    "pregão, convite, concurso, leilão e credenciamento.",
+    "concorrência, pregão, registro de preços, leilão e concurso.",
+    "pregão, concorrência, pré-qualificação, concurso e leilão."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 28: pregão, concorrência, concurso, leilão e diálogo competitivo.",
+   "distractors": [
+    "Tomada de preços e convite eram da Lei 8.666/1993.",
+    "Convite não existe na lei nova; credenciamento é instrumento auxiliar.",
+    "Registro de preços é instrumento auxiliar, não modalidade.",
+    "Pré-qualificação é instrumento auxiliar, não modalidade."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "locator": "art. 28"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-improb-1",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-12"
+   ],
+   "stem": "Após as alterações da Lei n.º 14.230/2021, a configuração de ato de improbidade administrativa previsto nos arts. 9º, 10 e 11 da Lei n.º 8.429/1992 exige:",
+   "options": [
+    "culpa grave ou dolo.",
+    "apenas a voluntariedade do agente.",
+    "conduta dolosa, entendida como vontade livre e consciente de alcançar o resultado ilícito tipificado.",
+    "dano ao erário em qualquer hipótese.",
+    "condenação criminal prévia."
+   ],
+   "correctOption": 2,
+   "explanation": "Art. 1º, §§1º e 2º: consideram-se atos de improbidade as condutas dolosas; dolo é a vontade livre e consciente de alcançar o resultado ilícito, não bastando a voluntariedade.",
+   "distractors": [
+    "A modalidade culposa foi suprimida pela Lei 14.230/2021.",
+    "A lei diz expressamente que não basta a voluntariedade (§2º).",
+    "O art. 11 não exige dano ao erário.",
+    "Não se exige condenação criminal prévia."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "locator": "art. 1º, §§1º e 2º"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-improb-2",
+   "subjectId": "nap",
+   "topicIds": [
+    "nap-09"
+   ],
+   "stem": "Pela redação vigente da Lei n.º 8.429/1992, a ação para aplicação das sanções de improbidade prescreve em:",
+   "options": [
+    "5 anos.",
+    "8 anos.",
+    "10 anos.",
+    "12 anos.",
+    "É imprescritível."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 23: a ação prescreve em 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+   "distractors": [
+    "5 anos era a regra anterior para mandatários (redação antiga).",
+    "10 anos não é o prazo vigente.",
+    "12 anos é limite de suspensão de direitos políticos no art. 10, não prescrição.",
+    "A ação sancionatória prescreve; a imprescritibilidade discutida no STF refere-se ao ressarcimento por ato doloso."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "locator": "art. 23"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-lgpd-1",
+   "subjectId": "ce",
+   "topicIds": [
+    "ce-14"
+   ],
+   "stem": "Para a LGPD, dado pessoal sensível NÃO inclui, por si só, o dado sobre:",
+   "options": [
+    "origem racial ou étnica.",
+    "convicção religiosa.",
+    "filiação a sindicato.",
+    "endereço residencial.",
+    "dado biométrico vinculado a pessoa natural."
+   ],
+   "correctOption": 3,
+   "explanation": "Art. 5º, II lista origem racial/étnica, convicção religiosa, opinião política, filiação sindical ou a organização religiosa, filosófica ou política, saúde, vida sexual, dado genético ou biométrico. Endereço é dado pessoal, mas não sensível.",
+   "distractors": [
+    "Origem racial ou étnica é sensível.",
+    "Convicção religiosa é sensível.",
+    "Filiação a sindicato é sensível.",
+    "Biométrico vinculado a pessoa natural é sensível."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "locator": "art. 5º, I e II"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-lgpd-2",
+   "subjectId": "nap",
+   "topicIds": [
+    "nap-11"
+   ],
+   "stem": "Na LGPD, a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais é o:",
+   "options": [
+    "titular.",
+    "operador.",
+    "encarregado.",
+    "controlador.",
+    "agente de fiscalização."
+   ],
+   "correctOption": 3,
+   "explanation": "Art. 5º, VI: controlador é a quem competem as decisões referentes ao tratamento.",
+   "distractors": [
+    "Titular é a pessoa natural a quem se referem os dados.",
+    "Operador realiza o tratamento em nome do controlador.",
+    "Encarregado é o canal de comunicação indicado pelo controlador (art. 41).",
+    "'Agente de fiscalização' não é figura definida no art. 5º."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "locator": "art. 5º"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-225-1",
+   "subjectId": "lea",
+   "topicIds": [
+    "lea-01"
+   ],
+   "stem": "Nos termos do art. 225, §4º, da Constituição Federal, NÃO figura entre os biomas/regiões declarados patrimônio nacional:",
+   "options": [
+    "a Floresta Amazônica brasileira.",
+    "a Mata Atlântica.",
+    "a Serra do Mar.",
+    "o Cerrado.",
+    "a Zona Costeira."
+   ],
+   "correctOption": 3,
+   "explanation": "O §4º lista Floresta Amazônica brasileira, Mata Atlântica, Serra do Mar, Pantanal Mato-Grossense e Zona Costeira. O Cerrado e a Caatinga não constam do texto.",
+   "distractors": [
+    "Floresta Amazônica consta do §4º.",
+    "Mata Atlântica consta do §4º.",
+    "Serra do Mar consta do §4º.",
+    "Zona Costeira consta do §4º."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "locator": "art. 225, §4º"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-225-2",
+   "subjectId": "lea",
+   "topicIds": [
+    "lea-01"
+   ],
+   "stem": "Conforme o art. 225, §3º, da CF/88, as condutas e atividades lesivas ao meio ambiente sujeitarão os infratores:",
+   "options": [
+    "apenas a sanções administrativas, se pessoa jurídica.",
+    "a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.",
+    "somente à reparação civil, se houver dolo.",
+    "a sanções penais apenas quando pessoas físicas.",
+    "a sanções administrativas, que substituem a reparação do dano."
+   ],
+   "correctOption": 1,
+   "explanation": "§3º: pessoas físicas ou jurídicas sujeitam-se a sanções penais e administrativas, independentemente da obrigação de reparar os danos (tríplice responsabilização).",
+   "distractors": [
+    "Pessoa jurídica também pode sofrer sanção penal.",
+    "A reparação independe de dolo e não é a única consequência.",
+    "Pessoas jurídicas também respondem penalmente.",
+    "Sanção administrativa não substitui a reparação."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "locator": "art. 225, §3º"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-6938-1",
+   "subjectId": "lea",
+   "topicIds": [
+    "lea-03"
+   ],
+   "stem": "No SISNAMA, estruturado pela Lei n.º 6.938/1981, os órgãos ou entidades estaduais responsáveis pela execução de programas, projetos e pelo controle e fiscalização de atividades capazes de provocar a degradação ambiental são os órgãos:",
+   "options": [
+    "superiores.",
+    "centrais.",
+    "executores.",
+    "seccionais.",
+    "locais."
+   ],
+   "correctOption": 3,
+   "explanation": "Art. 6º, V: órgãos seccionais são os órgãos ou entidades estaduais. O IMA/SC atua nessa posição.",
+   "distractors": [
+    "Órgão superior é o Conselho de Governo.",
+    "Órgão central é o órgão federal de coordenação.",
+    "Executores são IBAMA e ICMBio.",
+    "Locais são os órgãos municipais."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm",
+     "locator": "art. 6º"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-6938-2",
+   "subjectId": "lea",
+   "topicIds": [
+    "lea-03"
+   ],
+   "stem": "É instrumento da Política Nacional do Meio Ambiente listado no art. 9º da Lei n.º 6.938/1981:",
+   "options": [
+    "o plano diretor municipal.",
+    "o zoneamento ambiental.",
+    "a outorga onerosa do direito de construir.",
+    "o tombamento.",
+    "a desapropriação por interesse social."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 9º, II: zoneamento ambiental. Também são instrumentos padrões de qualidade, avaliação de impactos, licenciamento, entre outros.",
+   "distractors": [
+    "Plano diretor é instrumento da política urbana (Estatuto da Cidade).",
+    "Outorga onerosa é instrumento urbanístico.",
+    "Tombamento protege patrimônio cultural.",
+    "Desapropriação não está no art. 9º."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm",
+     "locator": "art. 9º"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-lc140-1",
+   "subjectId": "lea",
+   "topicIds": [
+    "lea-02"
+   ],
+   "stem": "De acordo com a LC n.º 140/2011, em caso de autos de infração lavrados por mais de um ente sobre o mesmo empreendimento licenciado:",
+   "options": [
+    "prevalece o auto do ente que primeiro lavrar.",
+    "prevalece o auto lavrado pelo órgão que detenha a atribuição de licenciamento ou autorização.",
+    "prevalece sempre o auto federal.",
+    "todos os autos são somados.",
+    "o conflito é decidido pelo CONAMA."
+   ],
+   "correctOption": 1,
+   "explanation": "Art. 17, §3º: os demais entes podem fiscalizar, prevalecendo o auto de infração lavrado pelo órgão que detenha a atribuição de licenciamento ou autorização.",
+   "distractors": [
+    "A ordem cronológica não define a prevalência.",
+    "Não há prevalência automática da União.",
+    "Não há soma de autos; a lei define qual prevalece.",
+    "O CONAMA não arbitra esse conflito."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm",
+     "locator": "art. 17"
+    }
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "seed-q-cf37-1",
+   "subjectId": "nap",
+   "topicIds": [
+    "nap-01"
+   ],
+   "stem": "O art. 37, caput, da Constituição Federal enumera como princípios expressos da Administração Pública:",
+   "options": [
+    "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "legalidade, finalidade, motivação, razoabilidade e eficiência.",
+    "supremacia do interesse público, legalidade, moralidade, publicidade e economicidade.",
+    "legalidade, impessoalidade, motivação, publicidade e eficácia.",
+    "legalidade, moralidade, probidade, transparência e eficiência."
+   ],
+   "correctOption": 0,
+   "explanation": "Art. 37, caput (redação da EC 19/1998): legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).",
+   "distractors": [
+    "Finalidade, motivação e razoabilidade estão na Lei 9.784 (art. 2º), não no caput do art. 37.",
+    "Supremacia do interesse público é princípio implícito; economicidade está no art. 70.",
+    "Motivação e eficácia não estão no caput do art. 37.",
+    "Probidade e transparência não estão no caput do art. 37."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "locator": "art. 37, caput"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-logica-1",
+   "subjectId": "rlm",
+   "topicIds": [
+    "rlm-07"
+   ],
+   "stem": "A negação lógica da proposição \"Se o processo foi instruído, então a decisão foi proferida\" é:",
+   "options": [
+    "Se o processo não foi instruído, então a decisão não foi proferida.",
+    "O processo foi instruído e a decisão não foi proferida.",
+    "O processo não foi instruído ou a decisão foi proferida.",
+    "Se a decisão não foi proferida, então o processo não foi instruído.",
+    "O processo não foi instruído e a decisão não foi proferida."
+   ],
+   "correctOption": 1,
+   "explanation": "~(p → q) ≡ p ∧ ~q.",
+   "distractors": [
+    "É a inversa, que não equivale à negação.",
+    "É equivalente ao próprio condicional (~p ∨ q), não à negação.",
+    "É a contrapositiva, equivalente ao condicional original.",
+    "Nega os dois componentes; não é a negação do condicional."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V, p. 58"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-logica-2",
+   "subjectId": "rlm",
+   "topicIds": [
+    "rlm-07"
+   ],
+   "stem": "A negação de \"Todo servidor do setor cumpriu a meta\" é:",
+   "options": [
+    "Nenhum servidor do setor cumpriu a meta.",
+    "Algum servidor do setor não cumpriu a meta.",
+    "Todo servidor do setor não cumpriu a meta.",
+    "Algum servidor do setor cumpriu a meta.",
+    "Nenhum servidor do setor deixou de cumprir a meta."
+   ],
+   "correctOption": 1,
+   "explanation": "A negação de \"todo A é B\" é \"algum A não é B\".",
+   "distractors": [
+    "\"Nenhum\" é a contrária, não a negação.",
+    "\"Todo... não\" equivale a \"nenhum\".",
+    "\"Algum cumpriu\" é compatível com a frase original.",
+    "Equivale à frase original."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V, p. 58"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-porcent-1",
+   "subjectId": "rlm",
+   "topicIds": [
+    "rlm-02"
+   ],
+   "stem": "Um setor analisou 200 processos em janeiro e 15% a mais em fevereiro. Em março, analisou 10% a menos que em fevereiro. Quantos processos foram analisados em março?",
+   "options": [
+    "200",
+    "205",
+    "207",
+    "210",
+    "230"
+   ],
+   "correctOption": 2,
+   "explanation": "Fevereiro: 200 × 1,15 = 230. Março: 230 × 0,90 = 207. Aumentos e reduções percentuais sucessivos não se somam.",
+   "distractors": [
+    "Voltar a 200 seria supor que +15% e −10% se anulam.",
+    "205 corresponde a +2,5%, erro de combinar os percentuais pela média.",
+    "210 corresponde a +5% (15 − 10), erro de somar percentuais.",
+    "230 é o valor de fevereiro."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V, p. 58 — Porcentagem"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-crase-1",
+   "subjectId": "lp",
+   "topicIds": [
+    "lp-06"
+   ],
+   "stem": "Assinale a alternativa em que o sinal indicativo de crase está empregado corretamente:",
+   "options": [
+    "O parecer foi entregue à Vossa Senhoria.",
+    "A servidora começou à analisar os processos.",
+    "Refiro-me à norma publicada ontem.",
+    "Ficaram frente à frente na reunião.",
+    "O pedido foi encaminhado à um analista."
+   ],
+   "correctOption": 2,
+   "explanation": "\"Referir-se a\" + artigo \"a\" de \"norma\" (feminino) = à.",
+   "distractors": [
+    "Não há crase antes de pronomes de tratamento como Vossa Senhoria.",
+    "Não há crase antes de verbo.",
+    "Não há crase entre palavras repetidas.",
+    "Não há crase antes de \"um\"/\"uma\" indefinidos (e \"um\" é masculino)."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V, p. 58 — crase"
+    }
+   ],
+   "difficulty": 1
+  },
+  {
+   "id": "seed-q-concord-1",
+   "subjectId": "lp",
+   "topicIds": [
+    "lp-06"
+   ],
+   "stem": "Assinale a frase correta quanto à concordância verbal segundo a norma-padrão:",
+   "options": [
+    "Fazem dois anos que o concurso foi anunciado.",
+    "Houveram muitas inscrições no último dia.",
+    "Devem haver recursos contra o gabarito.",
+    "Existem dúvidas sobre a prova de títulos.",
+    "Faltou dois documentos na inscrição."
+   ],
+   "correctOption": 3,
+   "explanation": "\"Existir\" é pessoal e concorda com o sujeito \"dúvidas\".",
+   "distractors": [
+    "\"Fazer\" indicando tempo é impessoal: \"Faz dois anos\".",
+    "\"Haver\" no sentido de existir é impessoal: \"Houve muitas inscrições\".",
+    "O auxiliar de \"haver\" impessoal também fica no singular: \"Deve haver\".",
+    "\"Faltar\" concorda com o sujeito: \"Faltaram dois documentos\"."
+   ],
+   "origin": "ai_original",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V, p. 58 — Concordância verbal e nominal"
+    }
+   ],
+   "difficulty": 2
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "seed-f-1",
+   "topicId": "ce-16",
+   "front": "Lei 9.784: prazo para interpor recurso?",
+   "back": "10 dias da ciência ou divulgação oficial (art. 59).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "art. 59"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-2",
+   "topicId": "ce-16",
+   "front": "Lei 9.784: prazo para a autoridade reconsiderar antes de encaminhar o recurso?",
+   "back": "5 dias (art. 56, §1º).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "art. 56 §1º"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-3",
+   "topicId": "ce-16",
+   "front": "Lei 9.784: prazo para decidir após a instrução?",
+   "back": "Até 30 dias, prorrogáveis por igual período motivadamente (art. 49).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "art. 49"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-4",
+   "topicId": "ce-16",
+   "front": "Lei 9.784: decadência para anular ato favorável?",
+   "back": "5 anos da prática do ato, salvo comprovada má-fé (art. 54).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "art. 54"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-5",
+   "topicId": "ce-13",
+   "front": "LAI: prazo de resposta quando não há acesso imediato?",
+   "back": "Até 20 dias, + 10 com justificativa (art. 11).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+     "locator": "art. 11"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-6",
+   "topicId": "ce-13",
+   "front": "LAI: prazos máximos de sigilo?",
+   "back": "Ultrassecreta 25; secreta 15; reservada 5 anos (art. 24 §1º).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+     "locator": "art. 24"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-7",
+   "topicId": "ce-22",
+   "front": "Estágios da despesa (Lei 4.320)?",
+   "back": "Empenho (art. 58) → liquidação (art. 63) → pagamento (arts. 62-65).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "arts. 58-65"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-8",
+   "topicId": "ce-22",
+   "front": "Restos a pagar?",
+   "back": "Despesas empenhadas e não pagas até 31/12; processadas × não processadas (art. 36).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "art. 36"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-9",
+   "topicId": "ce-20",
+   "front": "Crédito especial × suplementar × extraordinário?",
+   "back": "Especial: sem dotação; suplementar: reforço; extraordinário: urgente e imprevisto (art. 41).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "art. 41"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-10",
+   "topicId": "ce-24",
+   "front": "LRF: limite global de pessoal do Estado e do Executivo estadual?",
+   "back": "Estado 60% da RCL; Executivo estadual 49% (arts. 19 e 20).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "locator": "arts. 19-20"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-11",
+   "topicId": "ce-24",
+   "front": "LRF: alerta e limite prudencial?",
+   "back": "Alerta acima de 90% do limite (art. 59 §1º II); prudencial acima de 95% (art. 22 p.ú.).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "locator": "arts. 22 e 59"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-12",
+   "topicId": "ce-26",
+   "front": "Lei 14.133: modalidades?",
+   "back": "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "locator": "art. 28"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-13",
+   "topicId": "ce-26",
+   "front": "Lei 14.133: ordem julgamento × habilitação?",
+   "back": "Julgamento antes da habilitação (art. 17).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "locator": "art. 17"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-14",
+   "topicId": "ce-12",
+   "front": "Improbidade: elemento subjetivo exigido?",
+   "back": "Dolo (art. 1º §§1º e 2º); não existe mais modalidade culposa.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "locator": "art. 1º"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-15",
+   "topicId": "ce-12",
+   "front": "Improbidade: prazo prescricional?",
+   "back": "8 anos (art. 23).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "locator": "art. 23"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-16",
+   "topicId": "ce-14",
+   "front": "LGPD: quantas bases legais no art. 7º?",
+   "back": "10 hipóteses (incisos I a X).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "locator": "art. 7º"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-17",
+   "topicId": "lea-01",
+   "front": "CF art. 225 §4º: patrimônio nacional?",
+   "back": "Floresta Amazônica, Mata Atlântica, Serra do Mar, Pantanal Mato-Grossense e Zona Costeira.",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+     "locator": "art. 225 §4º"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-18",
+   "topicId": "lea-03",
+   "front": "SISNAMA: posição dos órgãos estaduais?",
+   "back": "Órgãos seccionais (Lei 6.938, art. 6º, V).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm",
+     "locator": "art. 6º"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-19",
+   "topicId": "lea-02",
+   "front": "LC 140: quem lavra o auto de infração?",
+   "back": "O órgão licenciador; seu auto prevalece (art. 17 e §3º).",
+   "sourceRefs": [
+    {
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm",
+     "locator": "art. 17"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  },
+  {
+   "id": "seed-f-20",
+   "topicId": "rlm-07",
+   "front": "Negação de p → q?",
+   "back": "p ∧ ~q.",
+   "sourceRefs": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/6e92d322-854e-4590-8338-b953838877ff.pdf",
+     "locator": "Anexo V p. 58"
+    }
+   ],
+   "validation": "rascunho",
+   "origin": "ai_original"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.tsbuildinfo
+# dados pessoais da Ana / de terceiros: ficam só no computador
+CLAUDE.md
+sources/2026-11-30_resultado-isencoes.pdf
