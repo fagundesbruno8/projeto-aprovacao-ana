@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import AISettings from '../components/AISettings';
 import { Badge, Card, Loading, Notice } from '../components/ui';
 import { holidayPresets, totals } from '../domain/availability';
 import { WEEKDAY_LONG, fmtDate, fmtMinutes, isValidISODate } from '../domain/dates';
@@ -158,6 +159,8 @@ export default function SettingsPage({ onboarding = false, onDone }: { onboardin
             }} /></label>
         </div>
       </Card>
+
+      {!onboarding && <div id="ia"><AISettings /></div>}
 
       {errors.map((e) => <Notice key={e} tone="bad">{e}</Notice>)}
       {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}

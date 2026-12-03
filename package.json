@@ -9,9 +9,11 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "edital": "python3 -I scripts/build_edital.py . && python3 -I scripts/build_seed_content.py ."
+    "edital": "python3 -I scripts/build_edital.py . && python3 -I scripts/build_seed_content.py .",
+    "roteiros": "python3 -I scripts/build_guides.py . .cache/youtube"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.11.0",
     "dexie": "^4.0.11",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",

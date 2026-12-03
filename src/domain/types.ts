@@ -73,6 +73,11 @@ export interface StudyTask {
   status: TaskStatus;
   phase: 1 | 2 | 3 | 4;
   reason?: string;
+  /** itens do roteiro já feitos (vídeo, leitura, prática...) */
+  checklist?: Record<string, boolean>;
+  /** tópicos grandes são estudados em partes (1..parts) */
+  part?: number;
+  parts?: number;
   planId: string;
   manual?: boolean;
   createdAt: ISODateTime;
@@ -269,4 +274,15 @@ export interface ChecklistItem {
   done: boolean;
   note: string;
   order: number;
+}
+
+export interface Chat {
+  id: string;
+  topicId: string | null;
+  title: string;
+  provider: 'claude' | 'openai';
+  model: string;
+  messages: { role: 'user' | 'assistant'; content: string; at: ISODateTime }[];
+  createdAt: ISODateTime;
+  updatedAt: ISODateTime;
 }

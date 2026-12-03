@@ -14,6 +14,7 @@ import type {
 } from '../domain/types';
 import { type AppDB, nowISO, uid } from './db';
 import { EDITAL, EDITAL_VERSION } from './seed';
+import { equivalentsMap, topicParts } from '../services/guides';
 
 export async function audit(db: AppDB, entity: string, entityId: string, action: string, detail = '') {
   await db.audit.put({ id: uid(), at: nowISO(), entity, entityId, action, detail });
@@ -100,11 +101,15 @@ export async function generatePlan(db: AppDB, today: ISODate = todayInTZ(), reas
   const diagnosticsDone = new Set(kept.filter((t) => t.type === 'diagnostico' && t.status !== 'missed' && t.status !== 'skipped').map((t) => t.subjectId!));
   for (const [sid, v] of Object.entries(settings.selfAssessment)) if (v) diagnosticsDone.add(sid);
   const organizationDone = kept.some((t) => t.type === 'organizacao' && t.status !== 'missed');
+  const validatedBySubject: Record<string, number> = {};
+  for (const q of await db.questions.toArray()) if (q.validation === 'validated' && !q.annulled) validatedBySubject[q.subjectId] = (validatedBySubject[q.subjectId] ?? 0) + 1;
   const planId = uid();
   const now = nowISO();
   const out = buildPlan({
     settings, subjects, topics, priorities, fromDate: today, usedMinutes: sel.usedMinutes, covered,
-    diagnosticsDone, organizationDone, planId, now, newId: uid,
+    diagnosticsDone, organizationDone, validatedBySubject, planId, now, newId: uid,
+    equivalents: equivalentsMap(),
+    topicParts: Object.fromEntries(topics.filter((t) => !t.parentId).map((t) => [t.id, topicParts(t.id)])),
   });
   await db.transaction('rw', db.tasks, db.audit, async () => {
     for (const id of sel.toMiss) await db.tasks.update(id, { status: 'missed', updatedAt: now });
@@ -298,6 +303,13 @@ export async function importQuestions(db: AppDB, items: NewQuestion[], label: st
   }
   await audit(db, 'questions', label, 'importação', `${added} adicionadas, ${dupes.length} duplicadas ignoradas`);
   return { added, dupes };
+}
+
+export async function toggleGuideItem(db: AppDB, taskId: string, key: string) {
+  const t = await db.tasks.get(taskId);
+  if (!t) return;
+  const checklist = { ...(t.checklist ?? {}), [key]: !t.checklist?.[key] };
+  await db.tasks.update(taskId, { checklist, updatedAt: nowISO() });
 }
 
 export async function setQuestionFlags(db: AppDB, id: string, patch: Partial<Pick<Question, 'validation' | 'annulled' | 'difficulty'>>) {

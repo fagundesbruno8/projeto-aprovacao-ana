@@ -58,6 +58,12 @@ export interface PlanInput {
   covered: Set<string>;
   diagnosticsDone: Set<string>;
   organizationDone: boolean;
+  /** questões validadas por disciplina: diagnóstico por questões só quando há estoque */
+  validatedBySubject?: Record<string, number>;
+  /** partes de estudo por tópico (padrão 1) */
+  topicParts?: Record<string, number>;
+  /** tópicos com o mesmo conteúdo: estudar um cobre o outro */
+  equivalents?: Record<string, string[]>;
   planId: string;
   now: ISODateTime;
   newId: () => string;
@@ -84,17 +90,18 @@ export function buildPlan(inp: PlanInput): PlanOutput {
   const score = (t: Topic) => inp.priorities.get(t.id)?.score ?? 0;
   const byPriority = (a: Topic, b: Topic) => score(b) - score(a) || a.order - b.order;
 
-  const coverQ = new Map<string, Topic[]>();
+  const coverQ = new Map<string, { t: Topic; part: number; parts: number }[]>();
   const practiceQ = new Map<string, Topic[]>();
   for (const id of subjIds) {
     const ts = roots.filter((t) => t.subjectId === id && t.status !== 'dominado');
-    coverQ.set(id, ts.filter((t) => !inp.covered.has(t.id) && (t.status === 'a_estudar' || t.status === 'em_estudo')).sort(byPriority));
+    coverQ.set(id, ts.filter((t) => !inp.covered.has(t.id) && (t.status === 'a_estudar' || t.status === 'em_estudo')).sort(byPriority)
+      .flatMap((t) => { const n = inp.topicParts?.[t.id] ?? 1; return Array.from({ length: n }, (_, k) => ({ t, part: k + 1, parts: n })); }));
     practiceQ.set(id, [...ts].sort((a, b) => (inp.priorities.get(b.id)?.components.gap ?? 0) - (inp.priorities.get(a.id)?.components.gap ?? 0) || byPriority(a, b)));
   }
   const practiceIdx = new Map<string, number>(subjIds.map((id) => [id, 0]));
   const covered = new Set(inp.covered);
-  const diagPending = subjIds.filter((id) => !inp.diagnosticsDone.has(id));
-  let orgDone = inp.organizationDone;
+  // sem questões validadas, o diagnóstico é a autoavaliação feita no onboarding
+  const diagPending = subjIds.filter((id) => !inp.diagnosticsDone.has(id) && (inp.validatedBySubject?.[id] ?? 0) >= 5);
 
   const swrr = new Map<string, number>(subjIds.map((id) => [id, 0]));
   let weekSeen = new Set<string>();
@@ -163,22 +170,13 @@ export function buildPlan(inp: PlanInput): PlanOutput {
     }
 
     if (phase === 1 && left > 0) {
-      if (!orgDone && left >= 20) {
-        dayTasks.push(mk(date, phase, {
-          type: 'organizacao', title: 'Organizar fontes e configurar o plano', plannedMinutes: 20,
-          objective: 'Conferir edital e errata no app, ajustar disponibilidade e dias bloqueados.',
-          criterion: 'Configurações revisadas e checklist de inscrição conferido.',
-        }));
-        left -= 20;
-        orgDone = true;
-      }
       while (diagPending.length && left >= 25) {
         const sid = diagPending.shift()!;
         const m = Math.min(30, left);
         dayTasks.push(mk(date, phase, {
           type: 'diagnostico', subjectId: sid, title: `Diagnóstico: ${subjName(sid)}`, plannedMinutes: m,
-          objective: 'Resolver questões validadas da disciplina; se não houver, registrar autoavaliação identificada como tal.',
-          criterion: 'Questões corrigidas ou autoavaliação registrada em Configurações.',
+          objective: 'Resolver questões validadas da disciplina sem consultar material, para medir o ponto de partida.',
+          criterion: 'Questões corrigidas e erros classificados.',
         }));
         left -= m;
       }
@@ -213,11 +211,17 @@ export function buildPlan(inp: PlanInput): PlanOutput {
       const pq = practiceQ.get(sid)!;
       let task: StudyTask | null = null;
       if ((phase === 1 || phase === 2 || phase === 3) && cq.length) {
-        const t = cq.shift()!;
-        covered.add(t.id);
+        const { t, part, parts } = cq.shift()!;
+        if (part === parts) {
+          covered.add(t.id);
+          for (const eq of inp.equivalents?.[t.id] ?? []) {
+            covered.add(eq);
+            for (const q of coverQ.values()) for (let k = q.length - 1; k >= 0; k--) if (q[k].t.id === eq) q.splice(k, 1);
+          }
+        }
         task = mk(date, phase, {
-          type: 'estudo', topicId: t.id, subjectId: sid, plannedMinutes: minutes,
-          title: `${phase === 3 ? 'Cobertura tardia' : 'Estudar'}: ${t.title}`,
+          type: 'estudo', topicId: t.id, subjectId: sid, plannedMinutes: minutes, part, parts,
+          title: `${phase === 3 ? 'Cobertura tardia' : 'Estudar'}: ${t.title}${parts > 1 ? ` (parte ${part}/${parts})` : ''}`,
           objective: 'Ler o texto oficial e o material do tópico, escrever um resumo de memória e resolver questões do tópico.',
           criterion: 'Resumo de memória feito e pelo menos 10 questões (ou todas as disponíveis) corrigidas.',
           reason: inp.priorities.get(t.id)?.reason,

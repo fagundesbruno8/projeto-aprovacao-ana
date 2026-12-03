@@ -17,15 +17,13 @@ const STATUS: Record<StudyTask['status'], [string, 'ok' | 'warn' | 'bad' | 'info
 };
 
 function linkFor(t: StudyTask): [string, string] | null {
-  if (t.type === 'estudo' && t.topicId) return [`#/biblioteca/${t.topicId}`, 'Abrir material do tópico'];
-  if ((t.type === 'questoes' || t.type === 'diagnostico') && (t.topicId || t.subjectId)) return [`#/questoes/${t.topicId ?? 's:' + t.subjectId}`, 'Abrir questões'];
-  if (t.type === 'erros' || t.type === 'revisao') return ['#/revisao', 'Abrir revisão'];
+  if (['estudo', 'questoes', 'diagnostico', 'erros', 'revisao'].includes(t.type)) return [`#/estudar/${t.id}`, 'Abrir roteiro da sessão'];
   if (t.type === 'simulado') return ['#/simulados', 'Abrir simulados'];
   if (t.type === 'organizacao') return ['#/documentos', 'Abrir documentação'];
   return null;
 }
 
-export default function TaskCard({ task, compact = false }: { task: StudyTask; compact?: boolean }) {
+export default function TaskCard({ task, compact = false, hideLink = false }: { task: StudyTask; compact?: boolean; hideLink?: boolean }) {
   const sessions = useLive(() => db.sessions.where('taskId').equals(task.id).toArray(), [task.id]);
   const topic = useLive(async () => (task.topicId ? db.topics.get(task.topicId) : undefined), [task.topicId]);
   const settings = useLive(() => db.settings.get('main'));
@@ -40,7 +38,7 @@ export default function TaskCard({ task, compact = false }: { task: StudyTask; c
   const secs = (sessions ?? []).reduce((a, s) => a + elapsed(s, now), 0);
   const running = (sessions ?? []).some((s) => s.running);
   const closed = task.status === 'done' || task.status === 'skipped' || task.status === 'missed';
-  const link = linkFor(task);
+  const link = hideLink ? null : linkFor(task);
 
   const finish = async (criterionMet: boolean) => {
     await completeTask(db, task.id, { criterionMet, manualMinutes: minutes === '' ? undefined : Number(minutes) });

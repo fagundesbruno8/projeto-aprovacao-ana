@@ -8,6 +8,6 @@ export default defineConfig({
   plugins: [react()],
   server: { host: '127.0.0.1', port: 5173 },
   preview: { host: '127.0.0.1', port: 4173 },
-  build: { chunkSizeWarningLimit: 800 },
+  build: { chunkSizeWarningLimit: 1200 },
   test: { environment: 'node', globals: true, include: ['src/tests/**/*.test.ts'] },
 });

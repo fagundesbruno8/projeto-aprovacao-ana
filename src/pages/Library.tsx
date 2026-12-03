@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import Video from '../components/Video';
+import { guideFor } from '../services/guides';
 import { Badge, Card, ConfirmButton, Empty, Loading, MindMap, Modal, Notice, ORIGIN_LABEL, PlainText, ValBadge } from '../components/ui';
 import type { ContentValidation, Material, MaterialKind, SourceRef } from '../domain/types';
 import { useLive } from '../hooks';
@@ -68,6 +70,16 @@ function TopicLibrary({ topicId }: { topicId: string }) {
         <div className="official">{topic.officialText}</div>
         <p className="small muted">Fonte oficial: {source ? <a href={source.url} target="_blank" rel="noreferrer">{source.title}</a> : topic.sourceId} · {topic.locator}</p>
       </Card>
+      {(() => {
+        const g = guideFor(topicId);
+        if (!g.videos.length && !g.readings.length) return null;
+        return (
+          <Card title="Aulas e leituras oficiais">
+            {g.readings.length > 0 && <ul className="reading-list">{g.readings.map((r, i) => <li key={i}><a href={r.url} target="_blank" rel="noreferrer"><b>{r.title}</b></a> <span className="muted small">— {r.locator}</span></li>)}</ul>}
+            {g.videos.length > 0 && <div className="grid two">{g.videos.map((v) => <Video key={v.id} v={v} />)}</div>}
+          </Card>
+        );
+      })()}
       {mats.length === 0 && (
         <Empty title="Ainda não há material confiável para este tópico">
           Tarefa sugerida: leia o texto oficial e a lei na fonte primária, faça um resumo de memória aqui (Novo material → Nota pessoal) ou <a href={`#/professor/${topicId}`}>gere teoria no Professor IA</a> e revise antes de validar.

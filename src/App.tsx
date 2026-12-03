@@ -12,6 +12,7 @@ import Mocks from './pages/Mocks';
 import Professor from './pages/Professor';
 import Questions from './pages/Questions';
 import ReviewPage from './pages/Review';
+import Study from './pages/Study';
 import SettingsPage from './pages/Settings';
 import { db } from './storage/db';
 import { autoSubmitExpired, generatePlan } from './storage/actions';
@@ -110,6 +111,7 @@ export default function App() {
         )}
         <main id="conteudo" tabIndex={-1}>
           {page === 'inicio' && <Dashboard />}
+          {page === 'estudar' && <Study route={route} />}
           {page === 'agenda' && <Agenda />}
           {page === 'edital' && <Edital />}
           {page === 'biblioteca' && <Library route={route} />}
@@ -120,7 +122,7 @@ export default function App() {
           {page === 'documentos' && <Docs />}
           {page === 'configuracoes' && <SettingsPage />}
           {page === 'dados' && <DataPage />}
-          {!NAV.some(([k]) => k === page) && <Notice tone="warn">Página não encontrada. <a href="#/inicio">Voltar ao início</a>.</Notice>}
+          {!NAV.some(([k]) => k === page) && page !== 'estudar' && <Notice tone="warn">Página não encontrada. <a href="#/inicio">Voltar ao início</a>.</Notice>}
         </main>
       </div>
     </div>

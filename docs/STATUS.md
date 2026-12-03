@@ -1,6 +1,6 @@
 # STATUS — Projeto Aprovação — Ana
 
-Atualizado em 03/12/2026.
+Atualizado em 03/12/2026 (v2: roteiro guiado, vídeos e IA integrada).
 
 ## Checklist por etapa
 
@@ -36,7 +36,7 @@ Atualizado em 03/12/2026.
 - [ ] **Banco de questões:** nenhuma questão real da FURB foi importada (sem fonte com permissão verificada). As 27 inéditas estão como "não validadas", então ainda não existe simulado com a matriz oficial. Caminho: gerar no Professor IA por tópico, revisar e validar, ou importar provas oficiais com permissão via CSV.
 
 ### E. Testes ✅
-`npm test` → **47 testes passando** (5 arquivos). Cobrem: agenda 120/180 = 72 dias e 165 h; feriados bloqueados; dia da prova; fuso America/Sao_Paulo; arredondamento das sessões; distribuição; todas as disciplinas toda semana; simulados semanais; véspera reduzida; replanejamento (histórico e orçamento); revisão 1/3/7/14/30 com teto na véspera; cronômetro após recarregar; prioridade neutra; gabarito; anuladas como corretas; mínimos de 50% (CG e CE); simulado parcial sem critérios; questões não validadas fora da métrica; domínio; importação de IA válida e inválida; CSV; duplicatas; integridade e hash das fontes; persistência após reabrir o banco; fluxo plano → sessão → revisão; erro → caderno → revisão; simulado com prazo vencido; backup de ida e volta; backup inválido recusado.
+`npm test` → **58 testes passando** (v2); na v1 eram 47 (5 arquivos). Cobrem: agenda 120/180 = 72 dias e 165 h; feriados bloqueados; dia da prova; fuso America/Sao_Paulo; arredondamento das sessões; distribuição; todas as disciplinas toda semana; simulados semanais; véspera reduzida; replanejamento (histórico e orçamento); revisão 1/3/7/14/30 com teto na véspera; cronômetro após recarregar; prioridade neutra; gabarito; anuladas como corretas; mínimos de 50% (CG e CE); simulado parcial sem critérios; questões não validadas fora da métrica; domínio; importação de IA válida e inválida; CSV; duplicatas; integridade e hash das fontes; persistência após reabrir o banco; fluxo plano → sessão → revisão; erro → caderno → revisão; simulado com prazo vencido; backup de ida e volta; backup inválido recusado.
 
 `npm run build` ✅ (TypeScript estrito sem erros).
 
@@ -44,6 +44,19 @@ Teste no navegador (Chrome, servidor dev): onboarding, geração do plano, cron�
 
 ### F. Entrega ✅
 README com comandos para macOS e Windows. URL local: http://127.0.0.1:5173/
+
+### v2 — Estudo guiado ✅
+- [x] **Roteiro por tópico** (`data/guides.json`, gerado por `scripts/build_guides.py`): 65 tópicos com dica do professor, leituras oficiais com link para o artigo (Planalto/ALESC) e **98 vídeos** do YouTube incorporados no app.
+- [x] Vídeos escolhidos automaticamente entre resultados reais do YouTube, só de canais de cursinhos/professores reconhecidos (Estratégia, Gran, AlfaCon, Nova, Focus, PHD, Monster, Me Julga, Prof. Noslen, Pamba, Álvaro Ferreira etc.), com duração de 6 a 150 min e incorporação permitida (oEmbed conferido). Tópicos de lei alterada recentemente (14.133, improbidade, LGPD) só aceitam vídeos dos últimos 4 anos.
+- [x] **Sessão de estudo guiada** (`#/estudar/<tarefa>`): o que o edital pede → assistir → ler na fonte → material → praticar (questões dentro da página) → resumo de memória → chat com o professor IA. Checklist dos passos salva na tarefa.
+- [x] **Início** mostra o roteiro do dia com passos e botão "Começar".
+- [x] Agenda começa com conteúdo **no dia 1** (diagnóstico vira autoavaliação no onboarding enquanto não houver questões validadas). Tópicos grandes viram 2–3 sessões com fatias contíguas de vídeos e leituras. Pares NAP ↔ Específicos com o mesmo conteúdo (LAI, LGPD, improbidade, Lei 9.784 etc.) contam como um só estudo, e todo o edital cabe no plano padrão.
+- [x] **IA integrada** (`src/services/ai.ts`): Claude pelo SDK oficial `@anthropic-ai/sdk` (padrão `claude-opus-5-5`, esforço médio, streaming, fallback do servidor em caso de recusa) ou ChatGPT pela API da OpenAI (modelos listados pela própria chave). Chave guardada só no `localStorage` do navegador, fora do backup. Conversas salvas na tabela `chats` (schema v2; backup v1 ainda é aceito).
+- [x] "Gerar direto com a IA" no Professor IA: o JSON volta direto para a validação e a prévia.
+- [x] 58 testes passando (novos: roteiros, partes, cobertura total, SSE, prompt sem dados pessoais, backup v1, conversas no backup).
+
+**Não testado ao vivo:** o chat com a API real. Não tenho chave e não devo usar uma; a integração passou nos tipos, no leitor de streaming e na tela sem chave. Quando a Ana cadastrar a chave, o botão "Testar chave" confirma o funcionamento.
+**Sem vídeo:** só `lea-04` (Lei estadual 14.675/2009); não há aula de cursinho reconhecido sobre ela. Os vídeos foram escolhidos por título, canal e audiência, sem ninguém assistir. Vale conferir os primeiros.
 
 ## Decisões
 - **Sem backend:** tudo no IndexedDB, sem chaves de API. A IA entra por copiar e colar, com o JSON validado por Zod.

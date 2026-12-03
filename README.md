@@ -41,8 +41,21 @@ Não abra o `index.html` com dois cliques: o app precisa do servidor local.
 |---|---|
 | `npm run build` | Gera a versão otimizada em `dist/` |
 | `npm run preview` | Serve a versão otimizada em http://127.0.0.1:4173/ |
-| `npm test` | Roda os 47 testes automáticos |
+| `npm test` | Roda os 58 testes automáticos |
 | `npm run edital` | Regera `data/edital.json` e o conteúdo inicial a partir de `sources/` (precisa de Python 3) |
+| `npm run roteiros` | Rebusca os vídeos do YouTube e regera `data/guides.json` (precisa de Python 3 e internet) |
+
+## Como é o dia a dia
+
+Abra **Início**: lá está o roteiro de hoje. Cada sessão lista o que **assistir** (aula do YouTube já tocando dentro do app), o que **ler** (link direto para o artigo da lei no Planalto/ALESC), as questões para **praticar** e o **resumo de memória**. Clique em **Começar →** para abrir a sessão completa, com cronômetro e o professor IA ao lado. Tópicos grandes (ex.: Direito Constitucional) são divididos em até 3 sessões.
+
+## Professor IA dentro do app (opcional)
+
+Em **Configurações → IA integrada**, cole uma chave de API da Anthropic (Claude) ou da OpenAI (ChatGPT) e clique em **Testar chave**. A partir daí:
+- toda sessão de estudo tem um chat que já conhece o tópico do edital;
+- **Professor IA → Gerar** cria questões, teoria e flashcards direto no app (entram como rascunho).
+
+A API é **cobrada à parte** da assinatura (ChatGPT Plus / Claude Pro não incluem API). Coloque um limite de gasto no site do provedor. A chave fica só no navegador daquele computador; não vai para backup nem para o GitHub. Sem chave, o modo copiar e colar continua funcionando.
 
 ## Primeiro uso
 

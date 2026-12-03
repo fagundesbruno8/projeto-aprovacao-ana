@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
-import { Badge, Card, Loading, Notice } from '../components/ui';
+import TutorChat from '../components/TutorChat';
+import { Badge, Card, Loading, Notice, Tabs } from '../components/ui';
+import { complete, explainError, hasKey, loadAIConfig } from '../services/ai';
 import { useLive } from '../hooks';
 import { type AIKind, parseAI } from '../schemas/ai';
 import { SCHEMAS, TEMPLATES } from '../services/prompts';
@@ -16,6 +18,9 @@ export default function Professor({ route }: { route: string }) {
   const [raw, setRaw] = useState('');
   const [result, setResult] = useState<{ kind: AIKind; topicId: string; items: Item[]; errors: string[]; warnings: string[] } | null>(null);
   const [saved, setSaved] = useState<string | null>(null);
+  const [tab, setTab] = useState<'chat' | 'gerar'>('chat');
+  const [gen, setGen] = useState<{ busy: boolean; err: string | null }>({ busy: false, err: null });
+  const ai = loadAIConfig();
   const subjects = useLive(() => db.subjects.toArray());
   const topics = useLive(() => db.topics.filter((t) => !t.parentId).toArray());
   const sources = useLive(() => db.sources.toArray());
@@ -76,10 +81,21 @@ export default function Professor({ route }: { route: string }) {
       <div className="page-h">
         <div>
           <h1>Professor IA</h1>
-          <p className="muted">Gere um prompt, cole no ChatGPT ou Claude que você já usa, e traga a resposta em JSON. Nada é enviado automaticamente; o prompt contém só o tópico e o texto oficial, sem dados pessoais.</p>
+          <p className="muted">Converse com a IA sobre qualquer tópico ou gere questões, teoria e flashcards que entram direto no app (sempre como rascunho, para você revisar).</p>
         </div>
       </div>
-      <div className="grid two">
+      <Tabs value={tab} onChange={setTab} items={[['chat', 'Conversar'], ['gerar', 'Gerar questões, teoria e flashcards']]} />
+      {tab === 'chat' && (
+        <Card>
+          <label className="field" style={{ maxWidth: 520, marginBottom: 10 }}>Assunto da conversa
+            <select value={topicId} onChange={(e) => setTopicId(e.target.value)}>
+              <option value="">Geral (sem tópico específico)</option>
+              {subjects.map((s) => <optgroup key={s.id} label={s.name}>{topics.filter((t) => t.subjectId === s.id).sort((a, b) => a.order - b.order).map((t) => <option key={t.id} value={t.id}>{t.title}</option>)}</optgroup>)}
+            </select></label>
+          <TutorChat key={topicId} topicId={topicId || null} />
+        </Card>
+      )}
+      {tab === 'gerar' && <div className="grid two">
         <Card title="1. Montar o prompt">
           <div className="fields">
             <label className="field">Tópico
@@ -100,6 +116,17 @@ export default function Professor({ route }: { route: string }) {
               </div>
             </>
           ) : <Notice tone="info">Escolha um tópico do edital.</Notice>}
+          {topic && hasKey(ai) && (
+            <div className="stack" style={{ marginTop: 10 }}>
+              <button className="primary" disabled={gen.busy} onClick={async () => {
+                setGen({ busy: true, err: null }); setSaved(null); setResult(null);
+                try { setRaw(await complete(ai, prompt)); } catch (e) { setGen({ busy: false, err: explainError(e) }); return; }
+                setGen({ busy: false, err: null });
+              }}>{gen.busy ? 'Gerando… (pode levar até 1 minuto)' : 'Gerar direto com a IA integrada'}</button>
+              {gen.err && <Notice tone="bad">{gen.err}</Notice>}
+              {raw && !gen.busy && !result && <Notice tone="ok">Resposta recebida no quadro ao lado. Clique em “Validar e pré-visualizar”.</Notice>}
+            </div>
+          )}
         </Card>
         <Card title="2. Importar a resposta">
           <details className="small"><summary>Formato JSON exigido</summary><pre className="plain small">{SCHEMAS[tpl.returns]}</pre></details>
@@ -128,7 +155,7 @@ export default function Professor({ route }: { route: string }) {
           )}
           {saved && <Notice tone="ok">{saved}</Notice>}
         </Card>
-      </div>
+      </div>}
     </div>
   );
 }

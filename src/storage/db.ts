@@ -1,6 +1,6 @@
 import Dexie, { type Table } from 'dexie';
 import type {
-  Attempt, AuditLog, ChecklistItem, ErrorNote, Flashcard, Material, Mock, Question, Review, Session, Settings, Source,
+  Attempt, AuditLog, Chat, ChecklistItem, ErrorNote, Flashcard, Material, Mock, Question, Review, Session, Settings, Source,
   StudyTask, Subject, Topic,
 } from '../domain/types';
 
@@ -9,11 +9,11 @@ export interface Meta {
   value: unknown;
 }
 
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 
 export const TABLES = [
   'sources', 'subjects', 'topics', 'tasks', 'sessions', 'materials', 'questions', 'attempts', 'reviews', 'errors',
-  'flashcards', 'mocks', 'settings', 'audit', 'checklist', 'meta',
+  'flashcards', 'mocks', 'settings', 'audit', 'checklist', 'meta', 'chats',
 ] as const;
 export type TableName = (typeof TABLES)[number];
 
@@ -34,10 +34,11 @@ export class AppDB extends Dexie {
   audit!: Table<AuditLog, string>;
   checklist!: Table<ChecklistItem, string>;
   meta!: Table<Meta, string>;
+  chats!: Table<Chat, string>;
 
   constructor(name = 'projeto-aprovacao-ana') {
     super(name);
-    this.version(SCHEMA_VERSION).stores({
+    this.version(1).stores({
       sources: 'id',
       subjects: 'id',
       topics: 'id, subjectId, parentId, status',
@@ -55,6 +56,7 @@ export class AppDB extends Dexie {
       checklist: 'id, category, order',
       meta: 'key',
     });
+    this.version(2).stores({ chats: 'id, topicId, updatedAt' });
   }
 
   table_(name: TableName): Table<{ id?: string; key?: string }, string> {

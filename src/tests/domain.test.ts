@@ -70,8 +70,14 @@ describe('planejador', () => {
     expect(phaseOf('2027-01-18', s)).toBe(3);
     expect(phaseOf('2027-02-01', s)).toBe(4);
   });
-  it('diagnóstico de todas as disciplinas na etapa 1', () => {
-    const diag = out.tasks.filter((t) => t.type === 'diagnostico');
+  it('dia 1 já tem estudo de conteúdo (sem questões validadas não há diagnóstico)', () => {
+    const d1 = out.tasks.filter((t) => t.date === '2026-12-04');
+    expect(d1.some((t) => t.type === 'estudo')).toBe(true);
+    expect(out.tasks.some((t) => t.type === 'diagnostico' || t.type === 'organizacao')).toBe(false);
+  });
+  it('com questões validadas, faz diagnóstico de cada disciplina na etapa 1', () => {
+    const o = plan(settings(), { validatedBySubject: { lp: 6, rlm: 6, nap: 6, lea: 6, ce: 36 } });
+    const diag = o.tasks.filter((t) => t.type === 'diagnostico');
     expect(new Set(diag.map((t) => t.subjectId)).size).toBe(5);
     diag.forEach((t) => expect(t.phase).toBe(1));
   });
@@ -95,6 +101,13 @@ describe('planejador', () => {
   it('evidencia tópicos que não cabem quando o tempo é curto', () => {
     const o = plan(settings({ weekdayMinutes: [30, 30, 30, 30, 30, 30, 30] }));
     expect(o.uncovered.length).toBeGreaterThan(0);
+  });
+  it('tópico grande vira sessões em partes, em ordem', () => {
+    const o = plan(settings(), { topicParts: { 'ce-01': 3 } });
+    const parts = o.tasks.filter((t) => t.topicId === 'ce-01' && t.type === 'estudo');
+    expect(parts.map((t) => t.part)).toEqual([1, 2, 3]);
+    expect(parts[0].title).toContain('parte 1/3');
+    expect(parts[0].date <= parts[2].date).toBe(true);
   });
   it('cada sessão tem objetivo e critério de conclusão', () => {
     out.tasks.forEach((t) => {

@@ -131,3 +131,26 @@ describe('persistência e integração', () => {
     expect(p.errors.join()).toMatch(/inexistente/);
   });
 });
+
+describe('compatibilidade e conversas', () => {
+  it('backup da versão 1 (sem conversas) ainda é aceito', async () => {
+    const d = new AppDB('teste-compat');
+    await seedIfNeeded(d);
+    const b = await exportBackup(d);
+    const old = { ...b, schemaVersion: 1, tables: { ...b.tables } } as Record<string, unknown> & { tables: Record<string, unknown> };
+    delete old.tables.chats;
+    const p = previewBackup(JSON.stringify(old));
+    expect(p.ok).toBe(true);
+    expect(p.counts.chats).toBe(0);
+    d.close();
+  });
+  it('conversas com a IA entram no backup', async () => {
+    const d = new AppDB('teste-chat');
+    await seedIfNeeded(d);
+    await d.chats.put({ id: 'c1', topicId: 'ce-16', title: 'dúvida', provider: 'claude', model: 'claude-opus-5-5', messages: [{ role: 'user', content: 'oi', at: '2026-12-04T00:00:00Z' }], createdAt: '', updatedAt: '' });
+    const b = await exportBackup(d);
+    expect(b.tables.chats).toHaveLength(1);
+    expect(JSON.stringify(b)).not.toMatch(/sk-ant|sk-proj/);
+    d.close();
+  });
+});

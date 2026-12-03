@@ -14,7 +14,7 @@ export const BackupSchema = z.object({
   schemaVersion: z.number().int().min(1).max(SCHEMA_VERSION),
   exportedAt: z.string(),
   editalVersion: z.string(),
-  tables: z.object(Object.fromEntries(TABLES.map((t) => [t, z.array(t === 'meta' ? metaRow : row)])) as unknown as Record<TableName, z.ZodArray<z.ZodTypeAny>>),
+  tables: z.object(Object.fromEntries(TABLES.map((t) => [t, t === 'chats' ? z.array(row).default([]) : z.array(t === 'meta' ? metaRow : row)])) as unknown as Record<TableName, z.ZodArray<z.ZodTypeAny>>),
 });
 export type Backup = z.infer<typeof BackupSchema>;
 

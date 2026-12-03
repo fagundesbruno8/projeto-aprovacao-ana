@@ -1,0 +1,1414 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-03",
+ "notice": "Vídeos selecionados automaticamente de canais de cursos/professores reconhecidos e verificados como incorporáveis; leituras apontam para Planalto/ALESC.",
+ "guides": {
+  "lp-01": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "W3XrpIRTgzA",
+     "title": "INTERPRETAÇÃO E COMPREENSÃO DE TEXTOS - com EXERCÍCIOS - Profa. Pamba",
+     "channel": "Professora Pamba",
+     "minutes": 28,
+     "query": "interpretação de texto para concursos aula"
+    },
+    {
+     "id": "IRe1duamo0M",
+     "title": "Pressupostos e Subentendidos [Prof. Noslen]",
+     "channel": "Professor Noslen",
+     "minutes": 11,
+     "query": "inferência pressuposto subentendido aula concurso"
+    }
+   ],
+   "tip": "Leia o enunciado antes do texto e grife a palavra que define o que a questão pede (inferir, afirmar, sugerir)."
+  },
+  "lp-02": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "yiNBsB6hfPo",
+     "title": "FIGURAS DE LINGUAGEM - As que mais caem em concurso",
+     "channel": "Prof. Álvaro Ferreira",
+     "minutes": 48,
+     "query": "funções da linguagem aula concurso"
+    },
+    {
+     "id": "n0e75nRstcU",
+     "title": "PASSO A PASSO para entender as FIGURAS DE LINGUAGEM!",
+     "channel": "Professor Noslen",
+     "minutes": 15,
+     "query": "figuras de linguagem para concursos aula"
+    }
+   ],
+   "tip": "Associe cada função ao elemento da comunicação (emissor → emotiva, receptor → apelativa...)."
+  },
+  "lp-03": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "voO8FT-9q6Y",
+     "title": "COESÃO E COERÊNCIA: APRENDA AGORA - Aula 15 - Profa. Pamba - Texto",
+     "channel": "Professora Pamba",
+     "minutes": 30,
+     "query": "coesão e coerência textual aula concurso"
+    },
+    {
+     "id": "2Pk3W74Mh2o",
+     "title": "🟣 CONJUNÇÕES | Aula de Português para concursos, vestibulares, provas, ENEM",
+     "channel": "Português com Letícia",
+     "minutes": 15,
+     "query": "conectivos e operadores argumentativos concurso aula"
+    }
+   ],
+   "tip": "Monte uma tabela conectivo → relação (adição, oposição, causa, conclusão, concessão)."
+  },
+  "lp-04": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "Fog96LT5Ngo",
+     "title": "Acentuação Gráfica - Português para Concursos com Sidney Martins",
+     "channel": "Focus Concursos",
+     "minutes": 31,
+     "query": "acentuação gráfica regras concurso aula"
+    },
+    {
+     "id": "bgSfgOhdcnk",
+     "title": "COMO USAR OS PORQUÊS? | POR QUE, PORQUE, POR QUÊ, PORQUE (Gramática para Concursos)",
+     "channel": "Professora Pamba",
+     "minutes": 35,
+     "query": "uso dos porquês aula concurso"
+    }
+   ],
+   "tip": "Pratique com listas curtas; acentuação cai em detalhes do Novo Acordo."
+  },
+  "lp-05": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "UQn3lWudBdM",
+     "title": "LÍNGUA PORTUGUESA PARA CONCURSOS  - Aula 1/2 - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 64,
+     "query": "classes de palavras aula completa concurso"
+    },
+    {
+     "id": "Gjv44CgF68Y",
+     "title": "🟣 ESTRUTURA e FORMAÇÃO de PALAVRAS (composição e derivação) || Português do Zero",
+     "channel": "Português com Letícia",
+     "minutes": 23,
+     "query": "formação de palavras derivação composição concurso"
+    }
+   ],
+   "tip": "Foque no valor da palavra no contexto (ex.: 'que' pronome x conjunção)."
+  },
+  "lp-06": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "4ZJnTqTk4_Y",
+     "title": "Concordância Verbal - Aula 01 [Prof Noslen]",
+     "channel": "Professor Noslen",
+     "minutes": 12,
+     "query": "concordância verbal e nominal concurso aula"
+    },
+    {
+     "id": "kpzcFU_zNqE",
+     "title": "Regência Nominal [Prof Noslen]",
+     "channel": "Professor Noslen",
+     "minutes": 17,
+     "query": "regência verbal e nominal concurso aula"
+    },
+    {
+     "id": "yUpRa62vcSI",
+     "title": "Crase - Aula 01 ♫ Concerto da Crase ♫ [Prof Noslen]",
+     "channel": "Professor Noslen",
+     "minutes": 15,
+     "query": "crase para concursos aula"
+    },
+    {
+     "id": "ODkVN0kRciE",
+     "title": "Pontuação - ponto final, exclamação e interrogação [Prof Noslen]",
+     "channel": "Professor Noslen",
+     "minutes": 10,
+     "query": "pontuação vírgula para concursos aula"
+    },
+    {
+     "id": "l_WxqVvmyGo",
+     "title": "Colocação Pronominal [Prof Noslen]",
+     "channel": "Professor Noslen",
+     "minutes": 16,
+     "query": "colocação pronominal concurso aula"
+    }
+   ],
+   "tip": "Tópico mais cobrado: estude em blocos (concordância → regência → crase → pontuação → colocação)."
+  },
+  "lp-07": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "dfkvdIGqZvs",
+     "title": "Semântica [Prof Noslen]",
+     "channel": "Professor Noslen",
+     "minutes": 15,
+     "query": "semântica para concursos aula"
+    },
+    {
+     "id": "QNAYFkJZZ2E",
+     "title": "SINÔNIMO x ANTÔNIMO: DIFERENÇAS - ENTENDA E ACERTE NA PROVA - Aula 3 - Profa. Pamba - Semântica",
+     "channel": "Professora Pamba",
+     "minutes": 9,
+     "query": "polissemia ambiguidade sinônimos aula português"
+    }
+   ],
+   "tip": "Treine substituições de palavras mantendo o sentido — padrão de questão FURB."
+  },
+  "lp-08": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "ysv8itaqdfk",
+     "title": "Não erre mais Português! 3 macetes que todo concurseiro deveria saber...",
+     "channel": "Prof. Álvaro Ferreira",
+     "minutes": 42,
+     "query": "reescrita de frases questões concurso aula"
+    }
+   ],
+   "tip": "Ao reescrever, cheque: sentido mantido? correção gramatical mantida?"
+  },
+  "lp-09": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "Aqh32VzKvqo",
+     "title": "Variação Linguística – Revisão Enem com Prof. Noslen",
+     "channel": "Professor Noslen",
+     "minutes": 48,
+     "query": "variação linguística aula concurso"
+    }
+   ],
+   "tip": "Saiba diferenciar adequação (contexto) de correção (norma-padrão)."
+  },
+  "rlm-01": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "aZLiNLvnzSE",
+     "title": "RACIOCÍNIO LÓGICO MATEMÁTICO PARA CONCURSOS 2024 - Aula 1/2 - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 63,
+     "query": "associação lógica raciocínio lógico concurso aula"
+    }
+   ],
+   "tip": "Use tabela de associação e marque o que é impossível primeiro."
+  },
+  "rlm-02": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "uIulBEk8gcM",
+     "title": "RAZÃO E PROPORÇÃO (Parte 1): Propriedades e Conceitos | Matemática Básica - Aula 24",
+     "channel": "Professor Ferretto | ENEM e Vestibulares",
+     "minutes": 23,
+     "query": "razão e proporção regra de três concurso aula"
+    },
+    {
+     "id": "CERiIwParX4",
+     "title": "PORCENTAGEM: Teoria e Exemplos | Matemática Básica - Aula 29",
+     "channel": "Professor Ferretto | ENEM e Vestibulares",
+     "minutes": 39,
+     "query": "porcentagem para concursos aula"
+    }
+   ],
+   "tip": "Porcentagens sucessivas multiplicam fatores (1,15 × 0,90)."
+  },
+  "rlm-03": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "Ff4KXdLIC0M",
+     "title": "Probabilidade | Com Prof. Felippe Loureiro - Focus Concursos",
+     "channel": "Focus Concursos",
+     "minutes": 114,
+     "query": "probabilidade para concursos aula"
+    }
+   ],
+   "tip": "Pergunte sempre: a ordem importa? (arranjo x combinação)."
+  },
+  "rlm-04": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "epFmO0M8gDk",
+     "title": "SISTEMA MÉTRICO DECIMAL: Transformação de Unidades | Matemática Básica - Aula 13",
+     "channel": "Professor Ferretto | ENEM e Vestibulares",
+     "minutes": 26,
+     "query": "sistema métrico decimal unidades de medida concurso aula"
+    }
+   ],
+   "tip": "Converta tudo para a mesma unidade antes de calcular."
+  },
+  "rlm-05": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "2sRWaVJh7_o",
+     "title": "Matemática Básica - Aula 31 - Média Aritmética",
+     "channel": "Professor Ferretto | ENEM e Vestibulares",
+     "minutes": 17,
+     "query": "média aritmética e ponderada concurso aula"
+    },
+    {
+     "id": "22iA3PPjr7c",
+     "title": "INTERPRETAÇÃO de TEXTOS para CONCURSO - Nunca mais erre!",
+     "channel": "Prof. Álvaro Ferreira",
+     "minutes": 46,
+     "query": "interpretação de gráficos e tabelas concurso"
+    }
+   ],
+   "tip": "Leia títulos e unidades dos gráficos antes dos números."
+  },
+  "rlm-06": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "W2aFL3pKqfU",
+     "title": "Raciocínio Lógico: Sequências envolvendo números, figuras e palavras.",
+     "channel": "Aprova Concursos",
+     "minutes": 11,
+     "query": "sequência numérica e de letras raciocínio lógico aula"
+    }
+   ],
+   "tip": "Procure diferença constante, razão, alternância ou padrão de letras."
+  },
+  "rlm-07": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "aZLiNLvnzSE",
+     "title": "RACIOCÍNIO LÓGICO MATEMÁTICO PARA CONCURSOS 2024 - Aula 1/2 - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 63,
+     "query": "lógica proposicional para concursos aula"
+    },
+    {
+     "id": "KGAOeHyWefY",
+     "title": "LÓGICA: EQUIVALÊNCIAS LÓGICAS",
+     "channel": "Equaciona Com Paulo Pereira",
+     "minutes": 9,
+     "query": "negação de proposições equivalências lógicas concurso"
+    }
+   ],
+   "tip": "Decore: ~(p→q) ≡ p ∧ ~q; p→q ≡ ~q→~p ≡ ~p ∨ q."
+  },
+  "rlm-08": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "5NPPjMh_ulo",
+     "title": "RLM para Concursos: Aprenda o que são Argumentações Lógicas de uma forma fácil e rápida",
+     "channel": "Focus Concursos",
+     "minutes": 27,
+     "query": "raciocínio lógico verbal analogias concurso aula"
+    }
+   ],
+   "tip": "Classificação de conceitos: identifique o critério que separa os grupos."
+  },
+  "rlm-09": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "k1vIVwxNqFc",
+     "title": "RACIOCÍNIO LÓGICO PARA CONCURSOS: Questões comentadas para QUALQUER PROVA",
+     "channel": "Nova Concursos",
+     "minutes": 60,
+     "query": "problemas de raciocínio lógico matemático resolução questões concurso"
+    }
+   ],
+   "tip": "Resolva muitas questões; anote o 'truque' de cada erro no caderno."
+  },
+  "nap-01": {
+   "readings": [
+    {
+     "title": "CF/88 — Princípios fundamentais (arts. 1º a 4º)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1",
+     "locator": "arts. 1º a 4º"
+    },
+    {
+     "title": "CF/88 — Direitos e deveres individuais e coletivos (art. 5º)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+     "locator": "art. 5º"
+    },
+    {
+     "title": "CF/88 — Direitos sociais (arts. 6º a 11)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art6",
+     "locator": "arts. 6º a 11"
+    },
+    {
+     "title": "CF/88 — Administração Pública (arts. 37 a 41)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37",
+     "locator": "arts. 37 a 41"
+    }
+   ],
+   "videos": [
+    {
+     "id": "oUSD07Rif2k",
+     "title": "Direito Constitucional do Zero 2025: Aula Completa do Básico ao Avançado!",
+     "channel": "Monster Concursos",
+     "minutes": 94,
+     "query": "direitos e garantias fundamentais art 5 aula concurso"
+    },
+    {
+     "id": "VrZ-6iJuyos",
+     "title": "⭐️ Princípios Fundamentais — Direito Constitucional | @PROFRILU | PHD Concursos ⭐️",
+     "channel": "PHD Concursos Públicos e Cursos de capacitação",
+     "minutes": 53,
+     "query": "princípios fundamentais constituição art 1 ao 4 aula"
+    }
+   ],
+   "tip": "Leia o art. 5º em partes; a FURB cobra literalidade."
+  },
+  "nap-02": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 37, caput (LIMPE)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37",
+     "locator": "art. 37"
+    },
+    {
+     "title": "Lei 9.784/1999 — art. 2º (princípios)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art2",
+     "locator": "art. 2º"
+    }
+   ],
+   "videos": [
+    {
+     "id": "eAVIZ6LWg4U",
+     "title": "Os Principais Princípios do Direito Administrativo",
+     "channel": "Monster Concursos",
+     "minutes": 48,
+     "query": "princípios da administração pública LIMPE aula concurso"
+    },
+    {
+     "id": "ZCE93TMAFeI",
+     "title": "Princípios do Direito Administrativo (Resumo) - LIMPE e Princípios Implícitos",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 14,
+     "query": "regime jurídico administrativo supremacia indisponibilidade interesse público aula"
+    }
+   ],
+   "tip": "Diferencie princípios expressos (art. 37) dos implícitos."
+  },
+  "nap-03": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 37, XIX e XX (criação de entidades)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37",
+     "locator": "art. 37, XIX e XX"
+    }
+   ],
+   "videos": [
+    {
+     "id": "g-PMobM92FQ",
+     "title": "Direito Administrativo para Concursos: ADMINISTRAÇÃO DIRETA E INDIRETA",
+     "channel": "Nova Concursos",
+     "minutes": 58,
+     "query": "organização administrativa administração direta e indireta aula concurso"
+    },
+    {
+     "id": "1jxlt12qK-k",
+     "title": "Administração Pública DIRETA e INDIRETA (resumo) - Características, Diferenças e Exemplos",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 15,
+     "query": "autarquias fundações empresas públicas sociedades de economia mista aula"
+    }
+   ],
+   "tip": "Monte um quadro: criação, regime, personalidade de cada entidade."
+  },
+  "nap-04": {
+   "readings": [
+    {
+     "title": "Lei 9.784/1999 — arts. 53 a 55 (anulação, revogação, convalidação)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art53",
+     "locator": "arts. 53 a 55"
+    }
+   ],
+   "videos": [
+    {
+     "id": "U0YFO6l7GGM",
+     "title": "Direito Administrativo para Concursos: Atos Administrativos",
+     "channel": "Nova Concursos",
+     "minutes": 58,
+     "query": "atos administrativos aula completa concurso"
+    },
+    {
+     "id": "L2lXiq54qno",
+     "title": "ATOS ADMINISTRATIVOS para Concursos Públicos (RESUMO) - Conceito, Espécies e Classificação",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 12,
+     "query": "anulação revogação convalidação atos administrativos aula"
+    }
+   ],
+   "tip": "Elementos: COMFORMOB (competência, finalidade, forma, motivo, objeto)."
+  },
+  "nap-05": {
+   "readings": [
+    {
+     "title": "Lei 9.784/1999 — texto integral",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "arts. 1º a 69"
+    }
+   ],
+   "videos": [
+    {
+     "id": "GZ8FSzQK9Y0",
+     "title": "LEI 9.784/99 - PROCESSO ADMINISTRATIVO FEDERAL - RIDISON LUCAS - PHD CONCURSOS",
+     "channel": "PHD Concursos Públicos e Cursos de capacitação",
+     "minutes": 59,
+     "query": "lei 9784 processo administrativo aula concurso"
+    }
+   ],
+   "tip": "Faça a tabela de prazos da lei (5, 10, 30 dias; 5 anos)."
+  },
+  "nap-06": {
+   "readings": [
+    {
+     "title": "CF/88 — arts. 165 a 169 (orçamentos)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art165",
+     "locator": "arts. 165 a 169"
+    }
+   ],
+   "videos": [
+    {
+     "id": "KlSEgX-rGCQ",
+     "title": "Orçamento Público - Leis Orçamentárias - PPA, LDO e LOA",
+     "channel": "Aprova Concursos",
+     "minutes": 46,
+     "query": "PPA LDO LOA orçamento público aula concurso"
+    },
+    {
+     "id": "qypPax2d4ug",
+     "title": "ORÇAMENTO PÚBLICO  - Resumo | PPA, LDO e LOA | Lei Orçamentária | Responsabilidade Fiscal",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 10,
+     "query": "princípios orçamentários aula concurso"
+    }
+   ],
+   "tip": "PPA = 4 anos; LDO = metas e prioridades; LOA = orçamento anual."
+  },
+  "nap-07": {
+   "readings": [
+    {
+     "title": "Lei 12.527/2011 (LAI)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+     "locator": "arts. 3º, 8º, 10 a 15, 23 e 24"
+    }
+   ],
+   "videos": [
+    {
+     "id": "oMRnm8BCISc",
+     "title": "Lei 12.527/2011 Comentada (Lei de Acesso à Informação)",
+     "channel": "Estratégia Carreira Jurídica",
+     "minutes": 65,
+     "query": "lei de acesso à informação aula concurso"
+    },
+    {
+     "id": "4pmxaESSBKw",
+     "title": "LEI DE ACESSO À INFORMAÇÃO (Lei 12.527) - RESUMO da LAI - Sigilo 100 anos",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 11,
+     "query": "lei 12527 LAI resumo concurso"
+    }
+   ],
+   "tip": "Prazos: 20+10 dias; recurso em 10 dias; sigilo 25/15/5 anos."
+  },
+  "nap-08": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "7rNy8ua-JLY",
+     "title": "Aula de Ética no Serviço Público professor Tiago Vidal | Concurso PRF Agente Administrativo-AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 26,
+     "query": "ética no serviço público aula concurso"
+    },
+    {
+     "id": "WyccWmudK9A",
+     "title": "CONCURSO PF ADMIINISTRATIVO 2025: ÉTICA - LEI DE CONFLITO DE INTERESSES",
+     "channel": "Nova Concursos",
+     "minutes": 65,
+     "query": "conflito de interesses integridade administração pública aula"
+    }
+   ],
+   "tip": "Relacione ética com improbidade e com deveres do servidor (Lei 6.745/1985)."
+  },
+  "nap-09": {
+   "readings": [
+    {
+     "title": "Lei 8.429/1992 (com Lei 14.230/2021)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "locator": "arts. 1º, 9º a 12 e 23"
+    }
+   ],
+   "videos": [
+    {
+     "id": "LkpK6hCClcE",
+     "title": "Resumo de Improbidade Administrativa",
+     "channel": "Prof. Herbert Almeida",
+     "minutes": 30,
+     "query": "lei de improbidade administrativa 14230 aula concurso"
+    }
+   ],
+   "tip": "Após 2021: só dolo; art. 11 é rol taxativo; prescrição 8 anos."
+  },
+  "nap-10": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "-_a81H4J80E",
+     "title": "Esquenta MPU - Téc. Administração | Adm. Pública: Transformação Digital - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 33,
+     "query": "transformação digital no serviço público concurso"
+    }
+   ],
+   "tip": "Tema novo: foque em riscos (vieses, transparência, supervisão humana) e benefícios."
+  },
+  "nap-11": {
+   "readings": [
+    {
+     "title": "Lei 13.709/2018 (LGPD)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "locator": "arts. 5º a 7º, 17 a 18 e 23 a 32"
+    }
+   ],
+   "videos": [
+    {
+     "id": "C_147jYoIhA",
+     "title": "LGPD Esquematizada: Lei geral de proteção de dados - Prof. Antônio Daud",
+     "channel": "Estratégia Concursos",
+     "minutes": 99,
+     "query": "LGPD para concursos aula completa"
+    },
+    {
+     "id": "M-ETuNbmJN4",
+     "title": "Lei Geral de Proteção de Dados (LGPD) - Conceitos e Características",
+     "channel": "Gran Cursos Online",
+     "minutes": 32,
+     "query": "LGPD tratamento de dados pelo poder público aula"
+    }
+   ],
+   "tip": "Capítulo IV (arts. 23 a 32) é o do poder público."
+  },
+  "lea-01": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 225 (Do Meio Ambiente)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art225",
+     "locator": "art. 225"
+    }
+   ],
+   "videos": [
+    {
+     "id": "6yHD_rtFEwE",
+     "title": "Noções de DIREITO AMBIENTAL - Resumo e Princípios (concursos e OAB)",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 10,
+     "query": "artigo 225 constituição meio ambiente aula concurso"
+    }
+   ],
+   "tip": "Leia o art. 225 inteiro três vezes; cai literal."
+  },
+  "lea-02": {
+   "readings": [
+    {
+     "title": "LC 140/2011",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm",
+     "locator": "arts. 1º a 17"
+    }
+   ],
+   "videos": [
+    {
+     "id": "--vs9pnlTDg",
+     "title": "COMPETÊNCIA AMBIENTAL - Atribuições da União, Estados e Municípios - Cooperação e Repartição",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 26,
+     "query": "lei complementar 140 2011 aula competências ambientais"
+    }
+   ],
+   "tip": "Foque nos arts. 7º a 9º (competências) e 13 a 17 (licenciamento e fiscalização)."
+  },
+  "lea-03": {
+   "readings": [
+    {
+     "title": "Lei 6.938/1981 (PNMA)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm",
+     "locator": "arts. 2º a 10"
+    }
+   ],
+   "videos": [
+    {
+     "id": "6yHD_rtFEwE",
+     "title": "Noções de DIREITO AMBIENTAL - Resumo e Princípios (concursos e OAB)",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 10,
+     "query": "lei 6938 política nacional do meio ambiente aula concurso"
+    },
+    {
+     "id": "CoVPhbXNBpI",
+     "title": "Política Nacional do MEIO AMBIENTE - Objetivos, Instrumentos, SISNAMA e Poder de Polícia Ambiental",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 23,
+     "query": "SISNAMA estrutura aula concurso"
+    }
+   ],
+   "tip": "Decore a estrutura do SISNAMA e os instrumentos do art. 9º."
+  },
+  "lea-04": {
+   "readings": [
+    {
+     "title": "Lei estadual 14.675/2009 — Código Estadual do Meio Ambiente (só Títulos I e II)",
+     "url": "https://leis.alesc.sc.gov.br/html/2009/14675_2009_lei.html",
+     "locator": "Títulos I e II"
+    }
+   ],
+   "videos": [],
+   "tip": "O edital pede só os Títulos I e II: princípios, objetivos e instrumentos da política estadual."
+  },
+  "lea-05": {
+   "readings": [
+    {
+     "title": "Lei estadual 17.354/2017 — criação do IMA",
+     "url": "https://leis.alesc.sc.gov.br/html/2017/17354_2017_lei.html",
+     "locator": "texto integral"
+    }
+   ],
+   "videos": [
+    {
+     "id": "C9BhGTt8M1g",
+     "title": "Concurso IMA SC: análise de edital com até R$ 12,3 mil e vagas na área ambiental!",
+     "channel": "Estratégia Concursos",
+     "minutes": 60,
+     "query": "IMA instituto do meio ambiente santa catarina concurso lei 17354"
+    }
+   ],
+   "tip": "Lei curta: leia toda (natureza autárquica, finalidade, competências)."
+  },
+  "ce-01": {
+   "readings": [
+    {
+     "title": "CF/88 — Princípios fundamentais (arts. 1º a 4º)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1",
+     "locator": "arts. 1º a 4º"
+    },
+    {
+     "title": "CF/88 — Direitos e garantias (arts. 5º a 17)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+     "locator": "arts. 5º a 17"
+    },
+    {
+     "title": "CF/88 — Organização do Estado (arts. 18 a 43)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art18",
+     "locator": "arts. 18 a 43"
+    },
+    {
+     "title": "CF/88 — Organização dos Poderes e funções essenciais (arts. 44 a 135)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art44",
+     "locator": "arts. 44 a 135"
+    },
+    {
+     "title": "CF/88 — Ordem econômica e política urbana (arts. 170 a 183)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art170",
+     "locator": "arts. 170 a 183"
+    },
+    {
+     "title": "CF/88 — Seguridade social (arts. 194 a 204)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art194",
+     "locator": "arts. 194 a 204"
+    }
+   ],
+   "videos": [
+    {
+     "id": "VrZ-6iJuyos",
+     "title": "⭐️ Princípios Fundamentais — Direito Constitucional | @PROFRILU | PHD Concursos ⭐️",
+     "channel": "PHD Concursos Públicos e Cursos de capacitação",
+     "minutes": 53,
+     "query": "direito constitucional para concursos do zero aula"
+    },
+    {
+     "id": "OLzMo6vDQPU",
+     "title": "Normas de eficácia PLENA, CONTIDA E LIMITADA - Dicas simples para aprender!",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 8,
+     "query": "aplicabilidade das normas constitucionais eficácia plena contida limitada aula"
+    },
+    {
+     "id": "oUSD07Rif2k",
+     "title": "Direito Constitucional do Zero 2025: Aula Completa do Básico ao Avançado!",
+     "channel": "Monster Concursos",
+     "minutes": 94,
+     "query": "organização do estado constituição aula concurso"
+    }
+   ],
+   "tip": "Tópico extenso: comece pela aplicabilidade e direitos fundamentais; poderes e ordem social nas sessões seguintes."
+  },
+  "ce-02": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 37",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37",
+     "locator": "art. 37"
+    }
+   ],
+   "videos": [
+    {
+     "id": "E6dBuJLD_vM",
+     "title": "DIREITO ADMINISTRATIVO PARA CONCURSOS 2022 - AULA 1/3 - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 63,
+     "query": "direito administrativo conceito fontes regime jurídico aula concurso"
+    },
+    {
+     "id": "ihauvi9UEPU",
+     "title": "Aula de Direito Administrativo Descomplicado com Evandro Guedes #01 - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 97,
+     "query": "princípios do direito administrativo aula concurso"
+    }
+   ],
+   "tip": "Fontes: lei, doutrina, jurisprudência, costumes."
+  },
+  "ce-03": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 37, XIX e XX",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37",
+     "locator": "art. 37, XIX e XX"
+    }
+   ],
+   "videos": [
+    {
+     "id": "ihauvi9UEPU",
+     "title": "Aula de Direito Administrativo Descomplicado com Evandro Guedes #01 - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 97,
+     "query": "organização administrativa centralização descentralização desconcentração aula"
+    }
+   ],
+   "tip": "Descentralização cria pessoa; desconcentração cria órgão."
+  },
+  "ce-04": {
+   "readings": [
+    {
+     "title": "Lei 9.637/1998 (Organizações Sociais)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+     "locator": "arts. 1º a 7º"
+    },
+    {
+     "title": "Lei 9.790/1999 (OSCIP)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9790.htm",
+     "locator": "arts. 1º a 10"
+    },
+    {
+     "title": "Lei 13.019/2014 (MROSC)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm",
+     "locator": "arts. 1º, 2º, 16, 17 e 29"
+    }
+   ],
+   "videos": [
+    {
+     "id": "E6eEeyKhHC8",
+     "title": "OS x OSCIP: O Guia Prático para Nunca Mais Confundir o Terceiro Setor na Prova!",
+     "channel": "Estratégia Carreira Jurídica",
+     "minutes": 15,
+     "query": "terceiro setor OS OSCIP organizações sociais aula concurso"
+    }
+   ],
+   "tip": "OS = contrato de gestão; OSCIP = termo de parceria; MROSC = termo de colaboração/fomento e acordo de cooperação."
+  },
+  "ce-05": {
+   "readings": [
+    {
+     "title": "Lei 9.784/1999 — arts. 50 e 53 a 55",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm#art50",
+     "locator": "arts. 50, 53 a 55"
+    }
+   ],
+   "videos": [
+    {
+     "id": "U0YFO6l7GGM",
+     "title": "Direito Administrativo para Concursos: Atos Administrativos",
+     "channel": "Nova Concursos",
+     "minutes": 58,
+     "query": "atos administrativos aula completa concurso"
+    },
+    {
+     "id": "L2lXiq54qno",
+     "title": "ATOS ADMINISTRATIVOS para Concursos Públicos (RESUMO) - Conceito, Espécies e Classificação",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 12,
+     "query": "atributos do ato administrativo aula"
+    }
+   ],
+   "tip": "Atributos: PATI (presunção, autoexecutoriedade, tipicidade, imperatividade)."
+  },
+  "ce-06": {
+   "readings": [
+    {
+     "title": "CF/88 — arts. 37 a 41 (servidores)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37",
+     "locator": "arts. 37 a 41"
+    },
+    {
+     "title": "Lei estadual 6.745/1985 — Estatuto dos Servidores de SC",
+     "url": "https://leis.alesc.sc.gov.br/html/1985/6745_1985_lei.html",
+     "locator": "provimento, vacância, direitos, deveres e processo disciplinar"
+    }
+   ],
+   "videos": [
+    {
+     "id": "cCEf-t_0w1E",
+     "title": "Direito Administrativo de Ponta a Ponta: Dominando Agentes Públicos",
+     "channel": "Gran Jurídico",
+     "minutes": 61,
+     "query": "agentes públicos cargos empregos funções aula concurso"
+    },
+    {
+     "id": "6GuvBwQOURE",
+     "title": "Estatuto dos Militares de SC (Lei 6.218/1983) | Aula Completa Concurso PMSC 2026 - Parte 1",
+     "channel": "Monster Concursos",
+     "minutes": 67,
+     "query": "estatuto dos servidores santa catarina lei 6745 aula"
+    },
+    {
+     "id": "GZ8FSzQK9Y0",
+     "title": "LEI 9.784/99 - PROCESSO ADMINISTRATIVO FEDERAL - RIDISON LUCAS - PHD CONCURSOS",
+     "channel": "PHD Concursos Públicos e Cursos de capacitação",
+     "minutes": 59,
+     "query": "processo administrativo disciplinar aula concurso"
+    }
+   ],
+   "tip": "Você já vive o estatuto: use casos do seu setor para fixar provimento, vacância e estabilidade."
+  },
+  "ce-07": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "bg_c71GTESE",
+     "title": "Concurso PMAL: Poderes da Administração Pública Direito Administrativo Simplificado!",
+     "channel": "Monster Concursos",
+     "minutes": 45,
+     "query": "poderes administrativos abuso de poder aula concurso"
+    }
+   ],
+   "tip": "Poderes: vinculado, discricionário, hierárquico, disciplinar, regulamentar e de polícia."
+  },
+  "ce-08": {
+   "readings": [
+    {
+     "title": "CF/88 — arts. 70 a 75 (controle externo)",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art70",
+     "locator": "arts. 70 a 75"
+    }
+   ],
+   "videos": [
+    {
+     "id": "FIghHQZw9MQ",
+     "title": "Princípios da Administração Pública para Concursos",
+     "channel": "Focus Concursos",
+     "minutes": 33,
+     "query": "controle da administração pública aula concurso"
+    }
+   ],
+   "tip": "Classifique: interno/externo, prévio/concomitante/posterior, legalidade/mérito."
+  },
+  "ce-09": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 37, §6º",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art37",
+     "locator": "art. 37, §6º"
+    }
+   ],
+   "videos": [
+    {
+     "id": "nemgBkfp5ao",
+     "title": "Concurso TSE Unificado: Direito Administrativo - Responsabilidade Civil do Estado",
+     "channel": "Nova Concursos",
+     "minutes": 58,
+     "query": "responsabilidade civil do estado aula concurso"
+    }
+   ],
+   "tip": "Teoria do risco administrativo; omissão → em regra subjetiva (atenção à jurisprudência)."
+  },
+  "ce-10": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 175",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art175",
+     "locator": "art. 175"
+    }
+   ],
+   "videos": [
+    {
+     "id": "fEQoH818qbg",
+     "title": "Direito Administrativo |⁠ Serviços Públicos: Delegação — Concessão x Permissão x Autorização",
+     "channel": "Gran Jurídico",
+     "minutes": 64,
+     "query": "serviços públicos conceito princípios concessão permissão aula concurso"
+    }
+   ],
+   "tip": "Delegação: concessão (contrato, licitação) x permissão x autorização."
+  },
+  "ce-11": {
+   "readings": [
+    {
+     "title": "Decreto-Lei 4.657/1942 (LINDB)",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+     "locator": "arts. 1º a 6º e 20 a 30"
+    }
+   ],
+   "videos": [
+    {
+     "id": "NlJ2jhvOOeI",
+     "title": "LINDB - Lei de Introdução às Normas do Direito Brasileiro",
+     "channel": "Monster Concursos",
+     "minutes": 71,
+     "query": "LINDB lei de introdução às normas do direito brasileiro aula concurso"
+    }
+   ],
+   "tip": "Arts. 20 a 30 (incluídos em 2018) tratam de decisões na Administração."
+  },
+  "ce-12": {
+   "readings": [
+    {
+     "title": "Lei 8.429/1992 (com Lei 14.230/2021)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+     "locator": "arts. 1º, 9º a 12, 17 e 23"
+    }
+   ],
+   "videos": [
+    {
+     "id": "LkpK6hCClcE",
+     "title": "Resumo de Improbidade Administrativa",
+     "channel": "Prof. Herbert Almeida",
+     "minutes": 30,
+     "query": "lei de improbidade administrativa 14230 aula concurso"
+    }
+   ],
+   "tip": "Atenção à redação nova (2021): materiais antigos estão desatualizados."
+  },
+  "ce-13": {
+   "readings": [
+    {
+     "title": "Lei 12.527/2011 (LAI)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+     "locator": "texto integral"
+    }
+   ],
+   "videos": [
+    {
+     "id": "oMRnm8BCISc",
+     "title": "Lei 12.527/2011 Comentada (Lei de Acesso à Informação)",
+     "channel": "Estratégia Carreira Jurídica",
+     "minutes": 65,
+     "query": "lei de acesso à informação aula concurso"
+    },
+    {
+     "id": "4pmxaESSBKw",
+     "title": "LEI DE ACESSO À INFORMAÇÃO (Lei 12.527) - RESUMO da LAI - Sigilo 100 anos",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 11,
+     "query": "lei 12527 LAI resumo concurso"
+    }
+   ],
+   "tip": "Transparência ativa (art. 8º) x passiva (pedidos, arts. 10 a 14)."
+  },
+  "ce-14": {
+   "readings": [
+    {
+     "title": "Lei 13.709/2018 (LGPD)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "locator": "arts. 1º a 18 e 23 a 32"
+    }
+   ],
+   "videos": [
+    {
+     "id": "C_147jYoIhA",
+     "title": "LGPD Esquematizada: Lei geral de proteção de dados - Prof. Antônio Daud",
+     "channel": "Estratégia Concursos",
+     "minutes": 99,
+     "query": "LGPD para concursos aula completa"
+    }
+   ],
+   "tip": "Princípios (art. 6º) e bases legais (art. 7º) são os mais cobrados."
+  },
+  "ce-15": {
+   "readings": [
+    {
+     "title": "Lei 12.846/2013 (Lei Anticorrupção)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+     "locator": "arts. 1º a 7º e 16 a 17"
+    }
+   ],
+   "videos": [
+    {
+     "id": "VEOAXMi4e5I",
+     "title": "LEI ANTICORRUPÇÃO (Lei 12.846/13) - Resumo para Concursos",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 11,
+     "query": "lei anticorrupção 12846 aula concurso"
+    }
+   ],
+   "tip": "Responsabilidade objetiva da pessoa jurídica; acordo de leniência (art. 16)."
+  },
+  "ce-16": {
+   "readings": [
+    {
+     "title": "Lei 9.784/1999 — texto integral",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+     "locator": "arts. 1º a 69"
+    }
+   ],
+   "videos": [
+    {
+     "id": "GZ8FSzQK9Y0",
+     "title": "LEI 9.784/99 - PROCESSO ADMINISTRATIVO FEDERAL - RIDISON LUCAS - PHD CONCURSOS",
+     "channel": "PHD Concursos Públicos e Cursos de capacitação",
+     "minutes": 59,
+     "query": "lei 9784 processo administrativo aula concurso"
+    }
+   ],
+   "tip": "Leia a lei inteira uma vez e depois só os prazos e o capítulo de recursos (arts. 56 a 65)."
+  },
+  "ce-17": {
+   "readings": [
+    {
+     "title": "LC estadual 741/2019 — estrutura da Administração de SC",
+     "url": "https://leis.alesc.sc.gov.br/html/2019/741_2019_lei_complementar.html",
+     "locator": "disposições gerais e estrutura"
+    }
+   ],
+   "videos": [
+    {
+     "id": "YilP95iBAfY",
+     "title": "Curso Intensivo PC SC - Delegado: Lei Complementar n. 741, de 12 de junho de 2019",
+     "channel": "Estratégia Carreira Jurídica",
+     "minutes": 48,
+     "query": "lei complementar 741 2019 santa catarina estrutura administrativa"
+    }
+   ],
+   "tip": "Foque na estrutura (secretarias, entidades vinculadas como o IMA)."
+  },
+  "ce-18": {
+   "readings": [
+    {
+     "title": "Lei 4.320/1964 — art. 2º",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art2",
+     "locator": "art. 2º"
+    }
+   ],
+   "videos": [
+    {
+     "id": "mEs3_UseET4",
+     "title": "ADMINISTRAÇÃO FINANCEIRA E ORÇAMENTÁRIA PARA CONCURSOS 2022 - AULA 1/3 - AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 61,
+     "query": "AFO orçamento público conceitos princípios orçamentários aula concurso"
+    }
+   ],
+   "tip": "Princípios: unidade, universalidade, anualidade, exclusividade, equilíbrio..."
+  },
+  "ce-19": {
+   "readings": [
+    {
+     "title": "CF/88 — art. 165",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art165",
+     "locator": "art. 165"
+    }
+   ],
+   "videos": [
+    {
+     "id": "KlSEgX-rGCQ",
+     "title": "Orçamento Público - Leis Orçamentárias - PPA, LDO e LOA",
+     "channel": "Aprova Concursos",
+     "minutes": 46,
+     "query": "PPA LDO LOA orçamento público aula concurso"
+    }
+   ],
+   "tip": "Prazos de envio/devolução dos projetos (ADCT art. 35, §2º) caem com frequência."
+  },
+  "ce-20": {
+   "readings": [
+    {
+     "title": "Lei 4.320/1964 — arts. 40 a 46",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art40",
+     "locator": "arts. 40 a 46"
+    },
+    {
+     "title": "CF/88 — arts. 166 e 167",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art166",
+     "locator": "arts. 166 e 167"
+    }
+   ],
+   "videos": [
+    {
+     "id": "v9JAa_oUWfQ",
+     "title": "AFO sem Mistérios - Créditos Adicionais | Com Anderson Ferreira",
+     "channel": "Gran Cursos Online",
+     "minutes": 55,
+     "query": "créditos adicionais AFO aula concurso"
+    },
+    {
+     "id": "G_gKMlAMwrg",
+     "title": "CRÉDITOS ADICIONAIS e VINCULAÇÃO DE RECEITAS - Direito Financeiro",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 21,
+     "query": "créditos suplementares especiais extraordinários"
+    }
+   ],
+   "tip": "Fontes para créditos: superávit financeiro, excesso de arrecadação, anulação, operações de crédito (art. 43)."
+  },
+  "ce-21": {
+   "readings": [
+    {
+     "title": "Lei 4.320/1964 — arts. 11 a 13",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art11",
+     "locator": "arts. 11 a 13"
+    }
+   ],
+   "videos": [
+    {
+     "id": "lGZTnIUoP8I",
+     "title": "RECEITA PÚBLICA - Conceito, Classificação, Estágios e Repartição | Direito Financeiro",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 23,
+     "query": "classificação da receita e despesa pública categorias econômicas aula"
+    }
+   ],
+   "tip": "Receitas/despesas correntes x de capital."
+  },
+  "ce-22": {
+   "readings": [
+    {
+     "title": "Lei 4.320/1964 — arts. 35 a 39 e 58 a 70",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art58",
+     "locator": "arts. 35-39 e 58-70"
+    }
+   ],
+   "videos": [
+    {
+     "id": "lGZTnIUoP8I",
+     "title": "RECEITA PÚBLICA - Conceito, Classificação, Estágios e Repartição | Direito Financeiro",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 23,
+     "query": "estágios da despesa pública AFO aula"
+    },
+    {
+     "id": "qypPax2d4ug",
+     "title": "ORÇAMENTO PÚBLICO  - Resumo | PPA, LDO e LOA | Lei Orçamentária | Responsabilidade Fiscal",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 10,
+     "query": "empenho liquidação pagamento aula concurso"
+    }
+   ],
+   "tip": "Despesa: empenho → liquidação → pagamento; restos a pagar processados x não processados."
+  },
+  "ce-23": {
+   "readings": [
+    {
+     "title": "LC 101/2000 (LRF)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+     "locator": "arts. 1º, 4º, 5º, 14 a 23 e 48 a 59"
+    }
+   ],
+   "videos": [
+    {
+     "id": "qypPax2d4ug",
+     "title": "ORÇAMENTO PÚBLICO  - Resumo | PPA, LDO e LOA | Lei Orçamentária | Responsabilidade Fiscal",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 10,
+     "query": "lei de responsabilidade fiscal aula concurso"
+    }
+   ],
+   "tip": "Renúncia (art. 14), despesa obrigatória continuada (art. 17), pessoal (arts. 18 a 23)."
+  },
+  "ce-24": {
+   "readings": [
+    {
+     "title": "CF/88 — arts. 165 a 169",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art165",
+     "locator": "arts. 165 a 169"
+    },
+    {
+     "title": "Lei 4.320/1964",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+     "locator": "texto integral"
+    },
+    {
+     "title": "LC 101/2000 (LRF) — arts. 18 a 23",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art18",
+     "locator": "arts. 18 a 23"
+    }
+   ],
+   "videos": [
+    {
+     "id": "qypPax2d4ug",
+     "title": "ORÇAMENTO PÚBLICO  - Resumo | PPA, LDO e LOA | Lei Orçamentária | Responsabilidade Fiscal",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 10,
+     "query": "lei de responsabilidade fiscal despesa com pessoal limites aula"
+    },
+    {
+     "id": "bgLWpMu7ROc",
+     "title": "Concurso Câmara Municipal de Campo Grande MS - Técnico Administrativo - Lei 4.320/64 de Orçamentos",
+     "channel": "AlfaCon",
+     "minutes": 31,
+     "query": "lei 4320 para concursos aula"
+    }
+   ],
+   "tip": "Limites: 50% União, 60% Estados (Executivo 49%); alerta 90%, prudencial 95%."
+  },
+  "ce-25": {
+   "readings": [
+    {
+     "title": "Lei 14.133/2021 — arts. 1º a 10",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "locator": "arts. 1º a 10"
+    }
+   ],
+   "videos": [
+    {
+     "id": "s8tNutu-Y_U",
+     "title": "Tudo o que você precisa saber sobre a Lei das Licitações",
+     "channel": "Estratégia Concursos",
+     "minutes": 99,
+     "query": "lei 14133 licitações aula completa concurso"
+    }
+   ],
+   "tip": "Princípios do art. 5º e definições do art. 6º."
+  },
+  "ce-26": {
+   "readings": [
+    {
+     "title": "Lei 14.133/2021 — arts. 17 a 28 (fases e modalidades)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art17",
+     "locator": "arts. 17 a 28"
+    },
+    {
+     "title": "Lei 14.133/2021 — arts. 72 a 81 (contratação direta e auxiliares)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art72",
+     "locator": "arts. 72 a 81"
+    }
+   ],
+   "videos": [
+    {
+     "id": "K1CXCXC7SRc",
+     "title": "Lei 14.133/21: Saiba tudo sobre as Modalidades de Licitação",
+     "channel": "Estratégia Concursos",
+     "minutes": 76,
+     "query": "lei 14133 modalidades de licitação aula"
+    },
+    {
+     "id": "A_Q1o_m0IRk",
+     "title": "NOVA LEI DE LICITAÇÕES E CONTRATOS ADMINISTRATIVOS - Resumo da Lei 14.133/2021 para Concursos",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 9,
+     "query": "contratação direta dispensa inexigibilidade lei 14133 aula"
+    }
+   ],
+   "tip": "Ordem das fases (art. 17) e diferenças entre dispensa (art. 75) e inexigibilidade (art. 74)."
+  },
+  "ce-27": {
+   "readings": [
+    {
+     "title": "Lei 14.133/2021 — arts. 89 a 154 (contratos)",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art89",
+     "locator": "arts. 89 a 154"
+    }
+   ],
+   "videos": [
+    {
+     "id": "qXe73cK0lkU",
+     "title": "Resumo de Licitações Públicas - Lei 14133",
+     "channel": "Prof. Herbert Almeida",
+     "minutes": 57,
+     "query": "contratos administrativos lei 14133 aula concurso"
+    }
+   ],
+   "tip": "Duração (arts. 105 a 114), alterações (art. 124 e 125), extinção (art. 137)."
+  },
+  "ce-28": {
+   "readings": [
+    {
+     "title": "Lei 14.133/2021 — arts. 155 a 174",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art155",
+     "locator": "arts. 155 a 174"
+    }
+   ],
+   "videos": [
+    {
+     "id": "K1CXCXC7SRc",
+     "title": "Lei 14.133/21: Saiba tudo sobre as Modalidades de Licitação",
+     "channel": "Estratégia Concursos",
+     "minutes": 76,
+     "query": "sanções lei 14133 infrações administrativas aula"
+    }
+   ],
+   "tip": "Sanções: advertência, multa, impedimento (até 3 anos), inidoneidade (3 a 6 anos)."
+  },
+  "ce-29": {
+   "readings": [
+    {
+     "title": "Código Penal — arts. 337-E a 337-P",
+     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+     "locator": "arts. 337-E a 337-P"
+    }
+   ],
+   "videos": [
+    {
+     "id": "A_Q1o_m0IRk",
+     "title": "NOVA LEI DE LICITAÇÕES E CONTRATOS ADMINISTRATIVOS - Resumo da Lei 14.133/2021 para Concursos",
+     "channel": "Me Julga - Cíntia Brunelli",
+     "minutes": 9,
+     "query": "crimes em licitações e contratos código penal 337 aula"
+    }
+   ],
+   "tip": "A Lei 14.133 levou os crimes para o Código Penal."
+  },
+  "ce-30": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "5CJt0C1OKi4",
+     "title": "MACETE DE ATOS ADMINISTRATIVOS PARA NÃO ESQUECER NA SUA PROVA DE CONCURSO (Direito Administrativo)",
+     "channel": "Fórmula da Aprovação - Prof. Gabriela Xavier",
+     "minutes": 11,
+     "query": "rotinas administrativas para concursos aula"
+    },
+    {
+     "id": "Ev6GZURby6g",
+     "title": "Concurso IFCE | Semana Decisiva: Arquivologia e gestão documental",
+     "channel": "Gran Cursos Online",
+     "minutes": 52,
+     "query": "gestão de documentos arquivologia concurso aula"
+    }
+   ],
+   "tip": "Item genérico do edital: relacione com redação oficial, documentos e atendimento."
+  },
+  "ce-31": {
+   "readings": [],
+   "videos": [
+    {
+     "id": "7rNy8ua-JLY",
+     "title": "Aula de Ética no Serviço Público professor Tiago Vidal | Concurso PRF Agente Administrativo-AlfaCon",
+     "channel": "AlfaCon",
+     "minutes": 26,
+     "query": "ética no serviço público aula concurso"
+    }
+   ],
+   "tip": "Use sua experiência de coordenação: comunicação, conflito, trabalho em equipe."
+  }
+ }
+}

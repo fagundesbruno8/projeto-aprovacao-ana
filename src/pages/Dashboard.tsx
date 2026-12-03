@@ -1,4 +1,6 @@
-import TaskCard from '../components/TaskCard';
+import { TYPE_LABEL } from '../components/TaskCard';
+import { GuideChecklist, guideItems } from './Study';
+import type { StudyTask } from '../domain/types';
 import { Badge, Card, Empty, Loading, Progress } from '../components/ui';
 import { addDays, diffDays, fmtDate, fmtMinutes } from '../domain/dates';
 import { evaluateMastery } from '../domain/mastery';
@@ -63,7 +65,7 @@ export default function Dashboard() {
                 {settings.blockedDates.includes(today) ? 'Dia bloqueado para descanso.' : today < settings.startDate ? 'O plano ainda não começou.' : <>Dia sem orçamento ou plano não gerado. <a href="#/agenda">Gerar/replanejar</a>.</>}
               </Empty>
             )}
-            {todayTasks.map((t) => <TaskCard key={t.id} task={t} compact />)}
+            {todayTasks.map((t, i) => <DayTask key={t.id} task={t} n={i + 1} />)}
           </div>
         </Card>
 
@@ -131,5 +133,28 @@ export default function Dashboard() {
         )}
       </Card>
     </div>
+  );
+}
+
+function DayTask({ task, n }: { task: StudyTask; n: number }) {
+  const items = guideItems(task);
+  const done = items.filter((i) => task.checklist?.[i.key]).length;
+  const closed = task.status === 'done' || task.status === 'skipped' || task.status === 'missed';
+  return (
+    <article className={`task ${task.status}`}>
+      <div className="task-h">
+        <div>
+          <div className="row gap"><Badge tone="info">{n}. {TYPE_LABEL[task.type]}</Badge>{closed && <Badge tone={task.status === 'done' ? 'ok' : 'warn'}>{task.status === 'done' ? 'concluída' : 'encerrada'}</Badge>}</div>
+          <strong>{task.title}</strong>
+        </div>
+        <div style={{ textAlign: 'right' }}>
+          <b>{fmtMinutes(task.plannedMinutes)}</b>
+          {items.length > 0 && <div className="small muted">{done}/{items.length} passos</div>}
+        </div>
+      </div>
+      {items.length > 0 ? <GuideChecklist task={task} /> : <div className="small">{task.objective}</div>}
+      {task.type === 'simulado' ? <a className="btn primary" href="#/simulados">Fazer o simulado →</a>
+        : <a className={`btn ${closed ? '' : 'primary'}`} href={`#/estudar/${task.id}`}>{closed ? 'Rever roteiro' : task.status === 'in_progress' ? 'Continuar →' : 'Começar →'}</a>}
+    </article>
   );
 }

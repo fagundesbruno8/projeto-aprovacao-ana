@@ -105,7 +105,7 @@ export function QuestionView({ q, selected, onSelect, revealed, topics }: { q: Q
   );
 }
 
-function Solver({ pool, topics }: { pool: Question[]; topics: Topic[]; subjects: Subject[] }) {
+export function Solver({ pool, topics }: { pool: Question[]; topics: Topic[]; subjects: Subject[] }) {
   const [idx, setIdx] = useState(0);
   const [sel, setSel] = useState<number | null>(null);
   const [conf, setConf] = useState<Confidence | ''>('');
