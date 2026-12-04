@@ -15,9 +15,10 @@ import ReviewPage from './Review';
 /** Lista de itens do roteiro de uma tarefa (vídeos, leituras, material, prática, resumo). */
 export function guideItems(task: StudyTask) {
   const g = guideSlice(task.topicId, task.part, task.parts);
-  const items: { key: string; kind: 'video' | 'leitura' | 'pratica' | 'resumo'; label: string; minutes?: number }[] = [];
+  const items: { key: string; kind: 'video' | 'leitura' | 'pratica' | 'resumo' | 'teoria'; label: string; minutes?: number }[] = [];
   const studying = task.type === 'estudo';
   const practicing = task.type === 'questoes' || task.type === 'diagnostico';
+  if (studying) items.push({ key: 'm', kind: 'teoria', label: 'Ler a teoria do tópico (aqui no app)' });
   if (studying || practicing) {
     (studying ? g.videos : g.videos.slice(0, 1)).forEach((v) => items.push({ key: `v:${v.id}`, kind: 'video', label: v.title, minutes: v.minutes }));
   }
@@ -27,7 +28,7 @@ export function guideItems(task: StudyTask) {
   return items;
 }
 
-const ICON = { video: '▶', leitura: '📖', pratica: '✎', resumo: '✍' };
+const ICON = { video: '▶', leitura: '📖', pratica: '✎', resumo: '✍', teoria: '📘' };
 
 export function GuideChecklist({ task }: { task: StudyTask }) {
   const items = guideItems(task);
@@ -117,6 +118,17 @@ export default function Study({ route }: { route: string }) {
 
       {task.type === 'estudo' && (
         <>
+          {mats.length > 0 && (
+            <Card title={<>📘 Teoria e resumos do tópico {check('m')}</>}>
+              {mats.map((m) => (
+                <details key={m.id} className="mat" open={m.kind === 'teoria'}>
+                  <summary><b>{m.title}</b> <ValBadge v={m.validation} /></summary>
+                  {m.kind === 'mapa' ? <MindMap text={m.body} /> : <PlainText text={m.body} />}
+                </details>
+              ))}
+            </Card>
+          )}
+
           <Card title={<>▶ Assista às aulas <span className="muted small">({g.videos.length})</span></>}>
             {g.videos.length === 0 ? <p className="muted small">Ainda não há vídeo selecionado para este tópico. Use o material abaixo e o professor IA.</p> : (
               <div className="grid two">
@@ -139,20 +151,10 @@ export default function Study({ route }: { route: string }) {
             {g.readings.length > 0 && <p className="muted small">Abre o texto oficial (Planalto/ALESC) em outra aba, já no artigo indicado quando o site permite. Leia com calma, grife prazos e exceções.</p>}
           </Card>
 
-          {mats.length > 0 && (
-            <Card title="Material do app sobre o tópico">
-              {mats.map((m) => (
-                <details key={m.id} className="mat">
-                  <summary><b>{m.title}</b> <ValBadge v={m.validation} /></summary>
-                  {m.kind === 'mapa' ? <MindMap text={m.body} /> : <PlainText text={m.body} />}
-                </details>
-              ))}
-            </Card>
-          )}
         </>
       )}
 
-      <Card title={<>✎ Pratique {check('q')}</>}>
+      <Card title={<>✎ Questões do tópico {check('q')}</>}>
         {pool.length === 0 ? (
           <Empty title="Ainda não há questões deste tópico">Peça ao professor IA abaixo: “Me faça 3 questões…”, ou gere um lote em <a href={`#/professor/${task.topicId ?? ''}`}>Professor IA</a>.</Empty>
         ) : (

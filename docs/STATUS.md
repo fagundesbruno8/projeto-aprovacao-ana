@@ -29,7 +29,7 @@ Atualizado em 03/12/2026 (v2: roteiro guiado, vídeos e IA integrada).
 ### D. Conteúdo ⚠️ parcial (honesto)
 - [x] Edital: 100% do programa do cargo com fonte e página.
 - [x] Conteúdo inicial em **rascunho**: 16 materiais, 27 questões inéditas e 20 flashcards (`data/seed-content.json`). Os artigos citados foram conferidos no Planalto em 03/12/2026 (Leis 9.784, 12.527, 4.320, LC 101, 14.133, 8.429, 13.709, 6.938 e LC 140). Mesmo assim, tudo exige revisão da Ana antes de validar.
-- [ ] **Cobertura real:** 13 dos 65 tópicos têm algum material. Faltam os outros 52, sobretudo:
+- [x] (v3) Todos os 65 tópicos têm teoria e questões. ~~Cobertura real: 13 dos 65 tópicos tinham material.~~ Faltam os outros 52, sobretudo:
   - Português (8 de 9 tópicos sem material), RLM (8 de 9), Noções de Adm. Pública (todos, mas há sobreposição com Específicos)
   - Específicos: Dir. Constitucional, atos, agentes públicos + **Lei estadual 6.745/1985**, poderes, controle, responsabilidade civil, serviços públicos, LINDB, Lei Anticorrupção, **LC estadual 741/2019**, terceiro setor, contratos e crimes da Lei 14.133
   - Legislação estadual: **Lei 14.675/2009 (Títulos I e II)** e **Lei 17.354/2017 (IMA)**. Sem material inicial, porque o texto não foi conferido na fonte da ALESC.
@@ -57,6 +57,12 @@ README com comandos para macOS e Windows. URL local: http://127.0.0.1:5173/
 
 **Não testado ao vivo:** o chat com a API real. Não tenho chave e não devo usar uma; a integração passou nos tipos, no leitor de streaming e na tela sem chave. Quando a Ana cadastrar a chave, o botão "Testar chave" confirma o funcionamento.
 **Sem vídeo:** só `lea-04` (Lei estadual 14.675/2009); não há aula de cursinho reconhecido sobre ela. Os vídeos foram escolhidos por título, canal e audiência, sem ninguém assistir. Vale conferir os primeiros.
+
+### v3 — Conteúdo pronto ✅
+- [x] **Teoria pronta para os 65 tópicos** (`scripts/content/*.py` → `data/seed-content.json`, versão 2), escrita a partir da lei e conferida pontualmente no Planalto e na ALESC (Leis estaduais 14.675, 17.354, 6.745 e LC 741 lidas na fonte em 03/12/2026).
+- [x] **312 questões comentadas** (no mínimo 4 por tópico, com 5 alternativas, gabarito, justificativa e explicação dos 4 distratores). As alternativas foram embaralhadas de forma fixa, com gabaritos distribuídos de A a E.
+- [x] Na sessão de estudo, a ordem é: o que o edital pede → teoria (aberta) → aulas → leis → questões do tópico → professor IA.
+- [ ] Tudo continua marcado como **rascunho / não validado**: é conteúdo gerado por IA. A Ana deve validar as questões em Questões → Gerenciar depois de conferir. Só assim elas entram na métrica principal e no simulado com matriz oficial.
 
 ## Decisões
 - **Sem backend:** tudo no IndexedDB, sem chaves de API. A IA entra por copiar e colar, com o JSON validado por Zod.

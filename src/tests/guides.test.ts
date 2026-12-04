@@ -73,3 +73,28 @@ describe('IA integrada', () => {
     expect(p).not.toMatch(/Gisele|Prisional|CPF/);
   });
 });
+
+describe('conteúdo pronto por tópico', () => {
+  it('todo tópico tem teoria e pelo menos 4 questões com 5 alternativas e 4 distratores explicados', async () => {
+    const seed = (await import('../../data/seed-content.json')).default as { materials: { topicId: string; kind: string; body: string }[]; questions: { topicIds: string[]; options: string[]; distractors: string[]; correctOption: number }[] };
+    for (const t of edital.topics.filter((x) => !x.parentId)) {
+      const teoria = seed.materials.filter((m) => m.topicId === t.id && m.kind === 'teoria');
+      expect(teoria.length, t.id).toBeGreaterThan(0);
+      expect(teoria[0].body.length, t.id).toBeGreaterThan(400);
+      const qs = seed.questions.filter((q) => q.topicIds.includes(t.id));
+      expect(qs.length, t.id).toBeGreaterThanOrEqual(4);
+    }
+    for (const q of seed.questions) {
+      expect(q.options).toHaveLength(5);
+      expect(q.distractors).toHaveLength(4);
+      expect(q.correctOption).toBeGreaterThanOrEqual(0);
+      expect(q.correctOption).toBeLessThanOrEqual(4);
+    }
+    const dist = [0, 1, 2, 3, 4].map((i) => seed.questions.filter((q) => q.correctOption === i).length / seed.questions.length);
+    dist.forEach((d) => expect(d).toBeGreaterThan(0.12));
+  });
+  it('roteiro de estudo começa pela teoria', () => {
+    const items = guideItems({ id: 't', topicId: 'ce-16', type: 'estudo' } as StudyTask);
+    expect(items[0].kind).toBe('teoria');
+  });
+});

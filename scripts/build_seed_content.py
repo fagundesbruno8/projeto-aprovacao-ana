@@ -368,5 +368,38 @@ f("19", "lea-02", "LC 140: quem lavra o auto de infração?", "O órgão licenci
 f("20", "rlm-07", "Negação de p → q?", "p ∧ ~q.", [r(EDITAL, "Anexo V p. 58")])
 
 root = Path(sys.argv[1])
-(root / "data" / "seed-content.json").write_text(json.dumps({"version": 1, "generatedAt": "2026-12-03", "notice": "Conteúdo gerado por IA, conferido pontualmente contra o Planalto; status rascunho/pendente até revisão da usuária.", "materials": M, "questions": Q, "flashcards": F}, ensure_ascii=False, indent=1), encoding="utf-8")
-print(len(M), "materiais,", len(Q), "questões,", len(F), "flashcards")
+
+# ---- conteúdo pronto por tópico (scripts/content/*.py) ----
+import hashlib, random
+sys.path.insert(0, str(root / "scripts" / "content"))
+import common  # noqa: E402
+for mod in ["lp", "rlm", "nap", "lea", "ce1", "ce2", "ce3"]:
+    __import__(mod)
+edital_topics = {t["id"] for t in json.loads((root / "data" / "edital.json").read_text())["topics"]}
+for t in common.TOPICS:
+    assert t["topic"] in edital_topics, t["topic"]
+    M.append({"id": f"seed-t-{t['topic']}", "topicId": t["topic"], "kind": "teoria", "title": t["title"], "body": t["body"],
+              "sourceRefs": t["refs"], "validation": "rascunho", "origin": "ai_original"})
+    for n, q in enumerate(t["questions"], 1):
+        Q.append({"id": f"seed-q-{t['topic']}-{n}", "subjectId": t["topic"].split("-")[0], "topicIds": [t["topic"]], "stem": q["stem"],
+                  "options": q["options"], "correctOption": q["correctOption"], "explanation": q["explanation"], "distractors": q["distractors"],
+                  "origin": "ai_original", "sourceRefs": [q["ref"]] if q["ref"] else t["refs"][:1], "difficulty": q["difficulty"]})
+
+def shuffle_q(q):
+    """Embaralha alternativas de forma determinística (por id), mantendo explicações dos distratores alinhadas."""
+    wrong = [i for i in range(5) if i != q["correctOption"]]
+    dmap = dict(zip(wrong, q["distractors"]))
+    order = list(range(5))
+    random.Random(int(hashlib.md5(q["id"].encode()).hexdigest(), 16)).shuffle(order)
+    q["options"] = [q["options"][i] for i in order]
+    q["correctOption"] = order.index(q["correctOption"])
+    q["distractors"] = [dmap[i] for i in order if i in dmap]
+
+for q in Q:
+    shuffle_q(q)
+
+ids = [q["id"] for q in Q]
+assert len(ids) == len(set(ids)), "ids repetidos"
+(root / "data" / "seed-content.json").write_text(json.dumps({"version": 2, "generatedAt": "2026-12-03", "notice": "Conteúdo gerado por IA, conferido pontualmente contra Planalto/ALESC; status rascunho/pendente até revisão da usuária.", "materials": M, "questions": Q, "flashcards": F}, ensure_ascii=False, indent=1), encoding="utf-8")
+from collections import Counter
+print(len(M), "materiais,", len(Q), "questões,", len(F), "flashcards; gabaritos:", dict(sorted(Counter("ABCDE"[q["correctOption"]] for q in Q).items())))
